@@ -86,6 +86,7 @@ a list of voices.
     * `-r 300` - a "rate" of 300 words per minute. Pretty close to how fast I
       like my audiobooks, and makes for a smaller file size.
 3. (optional?) convert aiff to mp3. Options:
+
     2. with ffmpeg. `ffmpeg -i in.aiff -ar 44100 -ac 1 -ab 48k out.mp3`. This is
     faster than VLC?
     1. with VLC. (I'm using an audiobook app that only supports mp3. If you
@@ -155,6 +156,6 @@ Which books lead to reading which other books?
     * [x] People's History of the United States
     * [ ] Woody Guthrie: A Life, Joe Klein
     * [ ] A pocket history of the United States, Henry Steel Commager
-* [ ] Radical Candor
+* [x] Radical Candor
     * [ ] Competing on the Edge: Strategy as Structured Chaos, Shona Brown
     * [ ] The Happiness Project, Gretchen Rubin
