@@ -1,5 +1,7 @@
 # Esperanto 💚
 
+ [#language](language)
+
 A simple, regular constructed language designed to bring the world together.
 
 ## Why

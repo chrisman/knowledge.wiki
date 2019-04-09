@@ -134,3 +134,8 @@ swap artist - title order
 ```
 :s,\(.*\) - \(.*\),\2 - \1,
 ```
+
+search and replace in all buffers
+```
+:bufdo %s/old/new/e | update
+```
