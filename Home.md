@@ -1,13 +1,15 @@
 # Knowledge
 
-💡 Document all the things
+> 💡 Document all the things
+
+## About
+
+This is a smattering of notes on random topics from studies, personal practice, and books that I read.
+
+Somebody else has already written about every topic herein elsewhere more clearly and more concisely and with more authority, but this is *my* collection of learning, so sucks to your ass mar.
 
 ## History
 
 - Inspired originally by [yoshuawuyts](https://github.com/yoshuawuyts/knowledge)
 
-- Finally moved to a github wiki after being further inspired by [kyle](https://github.com/kylecoberly/knowledge/wiki/) and [kim](https://github.com/kimschles/schlesinger-knowledge/wiki)
-
-## About
-
-This is a smattering of notes on random topics from studies, personal practice, and books that I read.
+- Finally moved from a local junk-drawer directory to a github wiki after being further inspired by [kyle](https://github.com/kylecoberly/knowledge/wiki/) and [kim](https://github.com/kimschles/schlesinger-knowledge/wiki)
