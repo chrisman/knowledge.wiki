@@ -4,7 +4,7 @@ a text browser
 
 `brew install lynx`
 
-I started using it to explore and participate in the gopher community.
+I started using it to explore and participate in the [[gopher]] community.
 
 ## help and settings
 
