@@ -81,3 +81,4 @@ I just got a new computer! This is what I did!
 
 - keybase
 - VLC: `brew cask install vlc`
+- caffeine: `brew cask install caffeine` - because my screen keeps dimming during video calls
