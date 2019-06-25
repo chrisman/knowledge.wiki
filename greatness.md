@@ -44,10 +44,11 @@ And there are six aspects of a great company
 
 And they all fit together in this way:
 
+```
 | **Stage**      | Build-up           | Build-up            | Build-up       | Breakthrough | Breakthrough          | Breakthrough      |
 | **Aspect**     | Level 5 Leadership | First Who Then What | Confront Facts | Hedgehog     | Culture of Discipline | Tech Accelerators |
 | **Discipline** | People             | People              | Thought        | Thought      | Actions               | Actions           |
-
+```
 
 ### Details
 
@@ -135,3 +136,7 @@ And they all fit together in this way:
     * Flow
     * Focus
     * Be
+
+## Quotes
+
+- "Bad companies are destroyed by crisis. Good companies survive them. Great companies are improved by them." - Andy Grove as quoted in *Measure What Matters*, end of chapter 3
