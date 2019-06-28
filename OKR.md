@@ -1,6 +1,6 @@
 # OKR
 
-> Objective, and Key Results
+> Objective and Key Results
 
 ## History
 
