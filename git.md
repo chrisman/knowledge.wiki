@@ -100,3 +100,4 @@ echo "notes" >> ./.git/info/exclude
 ## Resources:
 
 * oh-my-zsh git plugin cheatsheet: <https://github.com/robbyrussell/oh-my-zsh/wiki/Plugin:git>
+* advanced git aliases: <https://github.com/jlegrone/git-config>
