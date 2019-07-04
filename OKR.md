@@ -21,7 +21,9 @@
 ## "Superpowers"
 
 FATS:
+
 - **Focus** and Commit to Priorities
+    - "values cannot be transmitted by memo,* structured goal setting won’t take root by fiat"
 - **Align** and Connect for Teamwork
 - **Track** for Accountability
 - **Stretch** for Amazing
