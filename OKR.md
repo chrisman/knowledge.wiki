@@ -10,7 +10,7 @@
 
 ## some random rules
 
-- less is more
+- less is more: 3 - 5 KRs should be enough; Too many can dilute focus and obscure progress
 - set goals from the bottom up
 - no dictating
 - stay flexible
@@ -22,8 +22,21 @@
 
 FATS:
 
-- **Focus** and Commit to Priorities
-    - "values cannot be transmitted by memo,* structured goal setting won’t take root by fiat"
+- **Focus** and Commit to Priorities Choose the right goals.
+    - "values cannot be transmitted by memo, structured goal setting won’t take root by fiat"
+    - Communicate with clarity: transparency, collaboration, visibility
+
+        > "When you are tired of saying it, people are starting to hear it"
+
+    - What How When
+        - Needs to be short enough to be useful. Can be monthly, six weeks, or quarterly
+    - Pairing Key Results
+        - the dangers of one-dimensional goals:
+            - Ford Pinto had very clear goals, and was a death trap and a colossal failure
+            - Wells Fargo sales goals
+        - so KRs should come in twos: a *quality* goal for each *quantity*
+    - The Perfect and the Good: "Don't allow the perfect to be the enemy of the good"
+    - Less is more: discern and say no to things
 - **Align** and Connect for Teamwork
 - **Track** for Accountability
 - **Stretch** for Amazing
@@ -39,16 +52,31 @@ FATS:
 ## Glossary
 
 <dl>
+
 <dt>amb</dt>
-<dd>as measured by</dd>
+<dd>"as measured by"</dd>
+
+<dt>CFR</dt>
+<dd>Conversation, Feedback, Recognition</dd>
+
+<dt>FATS</dt>
+<dd>Focus Align Track Stretch: the four "superpowers" of the OKR</dd>
+
+<dt>GGW</dt>
+<dd>Goals Gone Wild: the idea that one-dimensional goals can be harmful</dd>
+
 <dt>KPI</dt>
 <dd>Key Performance Indicator</dd>
+
 <dt>MBO</dt>
-<dd>Managing By Objective.</dd>
+<dd>Managing By Objective: Peter Drucker's management method, and precursor to the OKR</dd>
+
 <dt>OKR</dt>
-<dd>Objective and Key Result</dd>
+<dd>Objective and Key Result: that's why we're here.</dd>
+
 </dl>
 
 ## Resources
 
 - https://www.whatmatters.com
+- _High Output Management_, Andy Grove
