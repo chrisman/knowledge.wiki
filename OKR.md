@@ -22,7 +22,7 @@
 
 FATS:
 
-- **Focus** and Commit to Priorities Choose the right goals.
+1. **Focus** and Commit to Priorities Choose the right goals.
     - "values cannot be transmitted by memo, structured goal setting won’t take root by fiat"
     - Communicate with clarity: transparency, collaboration, visibility
 
@@ -37,9 +37,14 @@ FATS:
         - so KRs should come in twos: a *quality* goal for each *quantity*
     - The Perfect and the Good: "Don't allow the perfect to be the enemy of the good"
     - Less is more: discern and say no to things
-- **Align** and Connect for Teamwork
-- **Track** for Accountability
-- **Stretch** for Amazing
+2. **Align** and Connect for Teamwork
+    - Adverse effects waterfall planning
+        1. Loss of agility
+        2. Loss of flexibility
+        3. Marginalized contributors
+        4. One-dimensional linkages
+3. **Track** for Accountability
+4. **Stretch** for Amazing
 
 ## Impacts of OKR
 
