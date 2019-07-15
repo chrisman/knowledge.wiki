@@ -36,3 +36,9 @@
 - `M-x eval-buffer`: reload the active buffer (e.g. `~/.emacs`)
 - `M-x list-packages`: list packages
 - `C-xb <Ret>` jumps to default buffer. (always `*scratch*`?)
+
+## Double False Start
+
+**Update**: I gave up on stock emacs because I couldn't figure out how to do simple things like installing plugins, and the community/availability of info was very lacking. I feel like there are blog posts and youtube videos out there for vim that simply aren't out there for emacs.
+
+So I've been using spacemacs.
