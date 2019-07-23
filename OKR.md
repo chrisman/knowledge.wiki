@@ -18,7 +18,7 @@
 - a tool; not a weapon
 - be patient; be resolute
 
-## "Superpowers"
+## Part I: Superpowers
 
 FATS:
 - **Focus** and Commit to Priorities. Choose the right goals.
@@ -39,7 +39,7 @@ FATS:
 - **Track** for Accountability
 - **Stretch** for Amazing
 
-## Impacts of OKR
+## Part II: Impacts of OKR
 
 1. CFR
     - Conversation, Feedback, Recognition
