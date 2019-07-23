@@ -21,7 +21,9 @@
 ## Part I: Superpowers
 
 FATS:
-- **Focus** and Commit to Priorities. Choose the right goals.
+
+1. **Focus** and Commit to Priorities Choose the right goals.
+    - "values cannot be transmitted by memo, structured goal setting won’t take root by fiat"
     - Communicate with clarity: transparency, collaboration, visibility
 
         > "When you are tired of saying it, people are starting to hear it"
@@ -35,9 +37,39 @@ FATS:
         - so KRs should come in twos: a *quality* goal for each *quantity*
     - The Perfect and the Good: "Don't allow the perfect to be the enemy of the good"
     - Less is more: discern and say no to things
-- **Align** and Connect for Teamwork
-- **Track** for Accountability
-- **Stretch** for Amazing
+2. **Align** and Connect for Teamwork
+    - Adverse effects waterfall planning
+        1. Loss of agility
+        2. Loss of flexibility
+        3. Marginalized contributors
+        4. One-dimensional linkages
+3. **Track** for Accountability
+    
+    > we’re left with zombie OKRs, on-paper whats and hows devoid of life or meaning
+
+    - some specialized software exists (of course it does)
+    - CUSS options, at any point in the cycle
+        - Continue (green)
+        - Update (yellow)
+        - Start: begin a new OKR
+        - Stop (red) What did I learn, how can I apply it?
+    - Wrap ups (retrospective and forward looking):
+        - objective scoring
+            - 0.7 to 1.0 = green. (We delivered.)
+            - 0.4 to 0.6 = yellow. (We made progress, but fell short of completion.)
+            - 0.0 to 0.3 = red. (We failed to make real progress.)
+        - subjective self-assessment
+            - progress and score are not necessarily the same
+        - reflection
+
+            > We do not learn from experience . . . we learn from reflecting on experience. - John Dewey
+
+4. **Stretch** for Amazing
+    - Two buckets of goals (Google):
+        - Committed: must be hit 100% of the time
+        - Aspirational: success rate hovers around 40%
+    - 10% vs 10x (1000%)
+    - Big Rocks - Stephen Covey
 
 ## Part II: Impacts of OKR
 
@@ -77,5 +109,4 @@ FATS:
 ## Resources
 
 - https://www.whatmatters.com
-
 - _High Output Management_, Andy Grove
