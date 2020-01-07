@@ -85,7 +85,7 @@ Weird stuff
 
 ## Plugins ##
 
-For the longest time, I didn't use any plugins. Now I do. ¯\_(ツ)_/¯
+For the longest time, I didn't use any plugins. Now I do. 🤷‍♀️
 
 Check out https://vimawesome.com/
 
