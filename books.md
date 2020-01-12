@@ -159,3 +159,6 @@ Which books lead to reading which other books?
 * [x] Radical Candor
     * [ ] Competing on the Edge: Strategy as Structured Chaos, Shona Brown
     * [ ] The Happiness Project, Gretchen Rubin
+* [x] We Are Indivisible
+    * [ ] Listen Liberal
+    * [ ] How Democracies Die
