@@ -18,7 +18,7 @@
 - a tool; not a weapon
 - be patient; be resolute
 
-## "Superpowers"
+## Part I: Superpowers
 
 FATS:
 
@@ -71,13 +71,33 @@ FATS:
     - 10% vs 10x (1000%)
     - Big Rocks - Stephen Covey
 
-## Impacts of OKR
+## Part II: Impacts of OKR
 
-1. CFR
-    - Conversation, Feedback, Recognition
-    - continuous performance management, and alternative to annual performance reviews
-2. Continuous Improvement
-3. Importance of Culture
+1. CFR: Continuous performance management (vs Annual Performance Review**. Goals
+   and performance management are decoupled from compensation
+    1. Conversation
+        1. Goal setting and reflection
+        2. Ongoing process update
+        3. Two-way coaching
+        4. Career growth
+        5. Lightweight performance reviews
+    2. Feedback
+    
+        > Feedback is an opinion, grounded in observations and experiences, which allows us to know what impression we make on others. - Sheryl Sandberg, *Lean In*
+
+    3. Recognition: peer recognition, two-way, ad-hoc, multi-channel
+2. Importance of Culture
+    - Project Aristotle questions: standout performance correlates to affirmative answers to these questions:
+        1. Structure and clarity: Are goals, roles, and execution plans on our team clear?
+        2. Psychological safety: Can we take risks on this team without feeling insecure or embarrassed?
+        3. Meaning of work: Are we working on something that is personally important for each of us?
+        4. Dependability: Can we count on each other to do high-quality work on time?
+        5. Impact of work: Do we fundamentally believe that the work we’re doing matters?
+    - Progress Principle
+        1. Catalysts (OKRs): actions that support work
+        2. Nourishers (CFRs): acts of interpersonal support
+
+
 
 ## Glossary
 
