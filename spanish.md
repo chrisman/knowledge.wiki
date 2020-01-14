@@ -14,7 +14,7 @@ like to be able to understand and engage with those particulars.
 - Mexican Spanish is the standard dialect of American Spanish.
   (Castillian/Peninsular Spanish is spoken in Spain.)
 
-## Typing
+## (how-to) Typing
 
 - Inverted question mark: Shift + Option + /
 - Inverted exclamation mark: Option + 1
@@ -76,3 +76,19 @@ __Other resources__
     - https://en.wikipedia.org/wiki/Rioplatense_Spanish
     - voseo: https://en.wikipedia.org/wiki/Voseo
 
+- Colombian: Antioquean / Paisa
+    - https://en.wikipedia.org/wiki/Paisa_Region#Language
+
+## Travel ✈️
+
+Places I've been and tried to speak Spanish
+
+- Mexico 🇲🇽
+    - Tijuanna
+    - Puerto Vallarta
+- Argentina 🇦🇷
+    - Buenos Aries 😍
+- Uruguay 🇺🇾
+- Colombia 🇨🇴
+    - Medellin
+    - Cartagena
