@@ -1,5 +1,3 @@
-# CSS
-
 CSS is an initialism that stands for *California Style Sheets*, after the place
 where they were invented.
 
