@@ -1,6 +1,16 @@
-# Code Reviews
+## Why
 
-## What to review for
+Why do a code review
+
+- Share domain knowledge across teams
+- Provide opportunities to learn, mentor, and teach
+- Build a stronger foundation of trust
+- (Presenter) Get better at talking about and describing code
+- (Reviewers) Get better at reading and understanding somebody else's code
+
+## What
+
+What do you look for when doing a review: Correctness, Clarity, Efficiency, Style
 
 - Correctness: Does it do what it's supposed to do?
     - Off-by-one
@@ -19,10 +29,10 @@
     - Asynchronous JavaScript / Digest Cycles
     - Using an ORM
 - Style: Does this meet your style standards?
-    - Comments
-    - Line length
+    - Comments (lint it)
+    - Line length (lint it)
+    - Indentation (lint it)
     - Naming conventions
-    - Indentation
 
 ## Resources
 
