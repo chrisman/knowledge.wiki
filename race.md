@@ -1,5 +1,3 @@
-# race
-
 - Racism: (One definition of) racism refers to a system of laws and processes
   that grow out of racial prejudice and discrimination. By this definition,
   white people cannot be racist because while they can experience prejudice and
