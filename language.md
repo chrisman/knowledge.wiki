@@ -1,4 +1,2 @@
-# Language
-
 - [[spanish]]
 - [[esperanto]]
