@@ -1,5 +1,3 @@
-# OKR
-
 > Objective and Key Results
 
 ## History
