@@ -1,4 +1,4 @@
-# Design
+> How to think about and solve problems and build things
 
 Most mistakes/errors are design problems
     - Ask 3 "why"s to get the cause of a mistake or error
