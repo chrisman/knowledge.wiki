@@ -1,5 +1,3 @@
-# Habits
-
 Every habit is a cycle of Cue, Response, Reward, driven by a _craving_.
 
 To change a habit, you must identify the Cue, keep the Reward, and change the
