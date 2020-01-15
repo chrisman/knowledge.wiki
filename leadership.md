@@ -1,5 +1,3 @@
-# Leadership
-
 > How to be a leader
 
 ## About
