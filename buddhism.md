@@ -1,5 +1,3 @@
-# Buddhism
-
 The teachings of the Buddha, in which there is no self and nothing really
 exists, and isn't that just groovy?
 
