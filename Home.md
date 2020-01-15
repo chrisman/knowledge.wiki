@@ -1,4 +1,4 @@
-# Knowledge
+# Knowledge 🧠
 
 > 💡 Document all the things
 
