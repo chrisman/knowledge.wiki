@@ -10,7 +10,7 @@ types of organizations:
 - bureaucratic: rules oriented
 - generative: performance oriented
 
-(accelerate)
+src: accelerate
 
 ---
 
@@ -20,4 +20,4 @@ culture exists on three levels:
 2. values: visible. possible of being discussed and debated. capable of framing relationships, events, activities.
 3. artifacts: most visible. written mission statements, vision statements, etc.
 
-(accelerate)
+src: accelerate
