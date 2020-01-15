@@ -1,5 +1,3 @@
-# Coaching
-
 - Something that leaders do
 - Something that happens during one-on-ones
 
