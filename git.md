@@ -23,6 +23,10 @@ Use good formatting
 
 * <http://tbaggery.com/2008/04/19/a-note-about-git-commit-messages.html>
 
+Be Conventional!
+
+- <https://www.conventionalcommits.org/en/v1.0.0/>
+
 Pre-commit checklist:
 
 - [ ] Only related/necessary changes/files are included.
