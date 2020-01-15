@@ -1,10 +1,8 @@
-# git
+> History is written by those with advanced git skills
+>
+> -https://twitter.com/elijahmanor/status/773194706830368769
 
-Get good at git
-
-* <https://xkcd.com/1597/>
-
-* <https://twitter.com/elijahmanor/status/773194706830368769>
+Get good at git: <https://xkcd.com/1597/>
 
 ## shortcuts
 
