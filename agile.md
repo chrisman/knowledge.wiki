@@ -1,5 +1,3 @@
-# Agile
-
 A set of values or preferences:
 
 | Better                       | Less good                   |
@@ -12,5 +10,5 @@ A set of values or preferences:
 Often contrasted with "Waterfall" development wherein you just build the whole
 damn thing at one go. i.e., plan the work, and work the plan.
 
-Can be implemented by workflows such as _Scrum_ or _Kanban_ or practices like
+Can be implemented by workflows such as [[_Scrum_]] or _Kanban_ or practices like
 Extreme Programming.
