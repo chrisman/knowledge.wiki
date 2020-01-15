@@ -1,5 +1,3 @@
-# Greatness
-
 A nebulous concept. How to be great.
 
 ## Cooking ramen
