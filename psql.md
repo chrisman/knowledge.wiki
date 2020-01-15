@@ -1,5 +1,3 @@
-# psql
-
 > postgreSQL command line
 
 - Connecting: `psql -d postgres`
