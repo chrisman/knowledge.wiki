@@ -1,5 +1,3 @@
-# lynx
-
 a text browser
 
 `brew install lynx`
