@@ -1,5 +1,3 @@
-# New Computer #
-
 > a migration journal
 
 ## Goal
