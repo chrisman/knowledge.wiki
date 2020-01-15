@@ -6,6 +6,18 @@
 
 types of organizations:
 
-- pathological: consolidates power
-- bureaucratic: protects, enforces rules
-- generative: creates stuff
+- pathological: power oriented
+- bureaucratic: rules oriented
+- generative: performance oriented
+
+(accelerate)
+
+---
+
+culture exists on three levels:
+
+1. assumptions: least visible. stuff we "just know." difficult to talk about.
+2. values: visible. possible of being discussed and debated. capable of framing relationships, events, activities.
+3. artifacts: most visible. written mission statements, vision statements, etc.
+
+(accelerate)
