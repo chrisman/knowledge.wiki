@@ -221,6 +221,8 @@ you run over to it and see what it is.
 catch the green light while it's still on, or slow down enough that the red
 light turns green by the time you get there.
 
+3. **I Hope That Person Is Just Sleeping**
+
 4. **Go Fast Game:** Sometimes you see a tree or a sign or a hydrant or a
 building or whatever, and you think to yourself, "I bet I can get there really
 fast" and then you run really fast and see how quick you can get there. That's
