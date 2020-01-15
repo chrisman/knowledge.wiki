@@ -1,5 +1,3 @@
-# Bash
-
 Bash and bash utils: how to do some stuff on the command line. Scripting,
 common utils, etc.
 
