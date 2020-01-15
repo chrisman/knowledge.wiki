@@ -1,5 +1,3 @@
-# Slack
-
 ## Slack (Concept)
 
 - A noble and worthwhile pursuit
