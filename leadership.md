@@ -1,5 +1,7 @@
 > How to be a leader
 
+note: rename this page to management?
+
 ## About
 
 General landing page for leadership and managing people.
@@ -17,3 +19,52 @@ The central concept is matching leadership styles to team phases
 One progesses down the mode chain by creating [[slack]] in phase 1, and using
 [[slack]] in phase 2 to learn and try new things. Phase 3 is nirvana, a utopia
 where no leaders are needed and teams self govern, company dynamics change.
+
+## Biceps
+
+a human's core needs in the workplace:
+
+1. Belonging
+2. Improvement/Progress
+3. Choice
+4. Equality/Fairness
+5. Predictability
+6. Significance
+
+src: Resilient Management
+
+## Management
+
+Responsibilities of a manager:
+
+1. Mentoring
+2. Coaching
+3. Sponsorship
+4. Feedback
+
+## Team roles and responsibilities
+
+Here are some tools for that
+
+## RACI
+
+a respsonsibility assignment matrix:
+
+1. Responsible: who does the work
+2. Accountable: which one person is on the hook
+3. Consulted: people with opinions and a little say-so
+4. Informed: who's updated on milestones, etc
+
+### Venn diagram
+
+literally draw it out
+
+![venn-diagram](venn-diagram.png)
+
+src: Resilient Management
+
+## Templates
+
+> Manager pro-tip: if you do something 3 times, create a template.
+
+src: https://twitter.com/jewelia/status/1039316126600060928
