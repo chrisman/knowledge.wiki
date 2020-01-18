@@ -68,3 +68,11 @@ src: Resilient Management
 > Manager pro-tip: if you do something 3 times, create a template.
 
 src: https://twitter.com/jewelia/status/1039316126600060928
+
+## How to manage people
+
+1. Do not criticize or complain
+2. Give honest and sincere appreciation: do not flatter
+3. The only way to get someone to do something is to make them want to do it
+
+src: How to win friends and influence people

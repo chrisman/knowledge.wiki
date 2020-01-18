@@ -12,3 +12,9 @@ damn thing at one go. i.e., plan the work, and work the plan.
 
 Can be implemented by workflows such as [[Scrum]] or _Kanban_ or practices like
 Extreme Programming.
+
+---
+
+Lean Project Management + Software Delivery Performance = Virtuous Cycle (opposite of "viscious cycle")
+
+src: Accelerate
