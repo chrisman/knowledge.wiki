@@ -102,13 +102,17 @@ a list of voices.
 
 ## Audiobooks
 
-I use [MP3 Audiobook Player][mp3abp] to play audiobooks on my iphone for the
+I used to use [MP3 Audiobook Player][mp3abp] to play audiobooks on my iphone for the
 following reasons:
 
 [mp3abp]: https://itunes.apple.com/us/app/mp3-audiobook-player/id891797540?mt=8
 
 1. Good speed controls
 2. easy FTP host/browser transfer.
+
+But then it stopped working: all the audio started sounding tinny and staticy whenever I tried to adjust the playback speed, and the maintainer never responded to any bug tickets I submitted.
+
+So now I use [bookplayer](https://apps.apple.com/us/app/bookplayer/id1138219998). It supports even easier transfers via AirDrop.
 
 Remaining challenges:
 
@@ -122,6 +126,8 @@ Media\My Audiobooks` somewhere else
 ## Graph
 
 Which books lead to reading which other books?
+
+This is something I don't really keep up with, but I'm curious about which books lead to which other books.
 
 * [x] American Heiress, Jeffrey Toobin
     * [ ] Blood in My Eye, George Jackson
