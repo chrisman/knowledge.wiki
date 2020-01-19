@@ -76,3 +76,13 @@ src: https://twitter.com/jewelia/status/1039316126600060928
 3. The only way to get someone to do something is to make them want to do it
 
 src: How to win friends and influence people
+
+## Tuckman's Stages of Group Development
+
+1. Forming: coordinating behaviors
+2. Storming: coaching behaviors
+3. Norming: empowering behaviors
+4. Performing: supporting behaviors
+5. Adjourning: disbandment
+
+src: https://en.wikipedia.org/wiki/Tuckman's_stages_of_group_development
