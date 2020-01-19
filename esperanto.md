@@ -31,7 +31,7 @@ __Vocabulary__
 * Telegramo - <https://telegramo.org/>
 * IRC - <http://webchat.freenode.net/?channels=#esperanto>
 * reddit - <https://www.reddit.com/r/Esperanto/> - also has a chatroom!
-* verda-chan - <http://8ch.net/esperanto/index.html>
+* ~verda-chan - <http://8ch.net/esperanto/index.html>~ 8chan lost its hosting for being [a cesspool of hate](https://blog.cloudflare.com/terminating-service-for-8chan/)
 * vikipedio - <https://eo.wikipedia.org/>
 * mastodon instance - <https://esperanto.masto.host/>
 * JuTubistoj
