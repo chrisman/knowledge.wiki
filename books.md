@@ -168,3 +168,5 @@ This is something I don't really keep up with, but I'm curious about which books
 * [x] We Are Indivisible
     * [ ] Listen Liberal
     * [ ] How Democracies Die
+* [x] Providence, Alan Moore
+    * [ ] The King in Yellow
