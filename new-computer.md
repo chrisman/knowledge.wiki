@@ -82,3 +82,4 @@ I just got a new computer! This is what I did!
 - caffeine: `brew cask install caffeine` - because my screen keeps dimming during video calls
 - fira code: `brew tap homebrew/cask-fonts && brew cask install font-fira-code` - monospaced code font with ligatures
 - zsh and omz: https://github.com/robbyrussell/oh-my-zsh --- neeeeded some zsh autocomplete, omz themes (git branches, etc) and aliases (git, primarily)
+- diff-so-fancy: better git diffs
