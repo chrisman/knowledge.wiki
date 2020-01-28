@@ -85,4 +85,16 @@ src: How to win friends and influence people
 4. Performing: supporting behaviors
 5. Adjourning: disbandment
 
+Not listed: rootin', tootin', shootin'
+
 src: https://en.wikipedia.org/wiki/Tuckman's_stages_of_group_development
+
+## Five Dysfunctions of a Team
+
+1. Absence of trust: unwilling to be vulnerable within the group
+2. Fear of conflict: seeking artificial harmony over constructive passionate debate
+3. Lack of commitment: feigning buy-in for group decisions creates ambiguity throughout the organization
+4. Avoidance of accountability: ducking the responsibility to call peers on counterproductive behavior which sets low standards
+5. Inattention to results: focusing on personal success, status and ego before team success
+
+src: The Five Dysfunctions of a Team
