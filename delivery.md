@@ -5,3 +5,5 @@
 3. Product and Process
 4. Lean Management and Monitoring
 5. Culture
+
+src: Accelerate
