@@ -1,4 +1,6 @@
-## a communication plan template
+## Communication Plan
+
+a communication plan template
 
 ```
 Header: author, date, status (e.g. draft)
