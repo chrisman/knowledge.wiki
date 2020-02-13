@@ -89,7 +89,7 @@ For the longest time, I didn't use any plugins. Now I do. 🤷‍♀️
 
 Check out https://vimawesome.com/
 
-A couple of favs:
+A couple of faves:
 
 * NERDTree - file explorer
 * fugitive and gitgutter - get some git in your life
@@ -103,9 +103,9 @@ A couple of favs:
 snoop people's vimrcs on github. Here's mine:
 https://github.com/chrisman/dotfiles/blob/master/vimrc
 
-## other resources ##
+## Appendix A: Links and resources ##
 
-+ Vimcasts! These are great. http://vimcasts.org/
++ Vimcasts! These are just great. http://vimcasts.org/
 
 + Giffy gifs! https://vimgifs.com/
 
@@ -114,7 +114,9 @@ https://github.com/chrisman/dotfiles/blob/master/vimrc
 + Great video about autocompletion, registers, generally typing less:
   https://www.youtube.com/watch?v=3TX3kV3TICU
 
-## Appendix A: FAQ ##
+- Coming Home To Vim: https://stevelosh.com/blog/2010/09/coming-home-to-vim/
+
+## Appendix B: FAQ ##
 
 Q. What kind of vim to use?
 
@@ -123,7 +125,7 @@ One of the glorious things about vim in the terminal is having quick access to
 the command line and to UNIX utils. And being able to quickly suspend (`c-z`)
 and drop into a shell or into a REPL.
 
-## Appendix B: Macros I use often enough to have written them down ##
+## Appendix C: Macros I use often enough to have written them down ##
 
 fix "smarty pants" formatting
 ```
