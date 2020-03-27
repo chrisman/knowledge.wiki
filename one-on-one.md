@@ -26,17 +26,12 @@ src: Resilient Management
 
 ## 1-on-1 Skills
 
-1. Mentor: Give advice based on your experience; do hands-onproblem solving
-   together. Mentorship is great forpeople who are new to their role or the
-   company.
+1. Mentor: Give advice based on your experience; do hands-onproblem solving together. Mentorship is great forpeople who are new to their role or the company.
 
-2. Coach: Ask open questions and offer reflections to help yourteammate explore
-   a topic more deeply and find theirown answers. Coaching is ideal when you’re
-   helping someone grow and sharpen their skills.
+2. Coach: Ask open questions and offer reflections to help yourteammate explore a topic more deeply and find theirown answers. Coaching is ideal when you’re helping someone grow and sharpen their skills.
 
-3. Sponsor: Develop and assign your teammate stretch projectsand growth
-   opportunities with more visibility. Sponsorthem to help them get to the next
-   career level
+3. Sponsor: Develop and assign your teammate stretch projectsand growth opportunities with more visibility. Sponsorthem to help them get to the next career level. Find opportunities to lead a team, research and return, or take your existing idea and take it a step or two further.
+  
 
 ## Feedback
 
