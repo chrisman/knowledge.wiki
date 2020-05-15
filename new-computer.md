@@ -6,80 +6,56 @@
 
 2. Don't just start reinstalling everything you had. Treat this as an opportunity to simplify, to throw everything out and only add stuff back as you truly need it.
 
+## Changelog
+
+1. Set up a new macbook pro in mid 2019?
+2. Wiped and set up same macbook pro April 2020
+
 ## Journal
 
 ### Day One ###
 
 I just got a new computer! This is what I did!
 
-1. Fixed the keyboard: install colemak, remove qwerty.
+1. keyboard and trackpad: install colemak, remove qwerty, tap to click, caps lock to ctrl
 
-2. Trackpad prefs: tap to click!
+2. Look and feel: dark mode, hide dock, hide menu bar
 
-1. Installed some system updates and installed xcode while I was at it.
+2. Package management: [Install homebrew](https://brew.sh/)
 
-2. Install homebrew
+    - side effect: this installs xcode command line tools. 
+    - note: had to run the installer a second time before it "took". Network error?
 
-2. Installed spectacle.app to get some gosh dang window management. How does macos not have any gosh dang window management!
+2. Window management: [Rectangle] is the successor to spectacle
 
-3. Ohhh, modifier keys: map caps lock to ctrl
+2. Browsers: open Safari to download Firefox. Never open Safari again.
 
-4. Change the computer name from the mangled garbage this computer arrived with so I don't have to look at it in my bash prompt. Realize that that doesn't change the host name, so decide to just change the prompt instead of changing the host name. Realize that macos doesn't use `.bashrc` but `.bash_profile`.
+    - Settings: search with ddg. never ask to remember passwords.
+    - Essential plugins: vimium, ublock origin, keepassxc
+    - other / work plugins: vuejs dev tools
 
-5. Browsers
-	- Install Firefox and Chrome
-	- Additional setup:
-		- block trackers
-		- don't save passwords
-		- set handlers for mailto: etc
-		- extensions
-			- vimium
-			- keepassxc
-			- ublock origin
+3. Passwords:
 
-6. passwords
-	- keepass: `brew cask install keepassxc`
-	- Dropbox (for syncing my password file): dropbox is now restricted to 3 devices??
+    - `brew cask install keepassxc`
+    - download keyfile
+    - setup browser plugin
 
-8. set a touch ID. think about the touch bar...
+3. Shell:
 
-7. keys
-	- create new ssh key, add to github
-	- ssh (tilde.town)
-		1. copy new public key to old computer
-		2. check that remote .ssh/authorized_keys was empty
-		3. scp ~/.ssh/newkey.pub host:~/.ssh/authorized_keys
-		4. ssh name@host.com from new computer
+    - zsh is the default shell now, so that's cool.
+    - [oh-my-zsh](https://ohmyz.sh/#install)
 
-7. brew install mosh, brew install tmux
+3. Keys: get keys from backup
 
-8. Hide dock, hide menu
+4. Dev tools
 
-9. Terminal: use option key as meta key
+    - [dotfiles](https://github.com/chrisman/dotfiles)
+    - vim: `brew install neovim`, install [Plug](https://github.com/junegunn/vim-plug#neovim), `:PlugInstall`
+    - `brew install tmux` and watch it break its own config YET AGAIN
+    - `brew install mosh`
+    - [install nvm](https://github.com/nvm-sh/nvm#installing-and-updating), install current LTS node.
+    - terminal: use Option as Meta key (whyyy is this not the default)
 
-### day two ###
+4. Other:
 
-10. project specific stuff
-	- brew isntall rvm
-		- brew install gpg
-	- brew install yarn
-	- brew install redis, brew services start redis
-	- brew install postgresql, brew services start postgresql
-
-11. configs
-	- bash_profile: alias ls="ls -FG"
-
-12. used zsh for the first time for some better autocomplete when trying to quickly edit files. first time I felt tempted so far to switch back to zsh from the default bash
-
-13. more project stuff
-	- nvm: nvm install lts
-	- cmake
-
-### much later ###
-
-- keybase
-- VLC: `brew cask install vlc`
-- caffeine: `brew cask install caffeine` - because my screen keeps dimming during video calls
-- fira code: `brew tap homebrew/cask-fonts && brew cask install font-fira-code` - monospaced code font with ligatures
-- zsh and omz: https://github.com/robbyrussell/oh-my-zsh --- neeeeded some zsh autocomplete, omz themes (git branches, etc) and aliases (git, primarily)
-- diff-so-fancy: better git diffs
+    - `brew install slack`
