@@ -55,7 +55,9 @@ I just got a new computer! This is what I did!
     - `brew install mosh`
     - [install nvm](https://github.com/nvm-sh/nvm#installing-and-updating), install current LTS node.
     - terminal: use Option as Meta key (whyyy is this not the default)
+    - `brew install the_silver_searcher`
 
 4. Other:
 
     - `brew install slack`
+    - my old standby Licecap doesn't work on Catalina, so `brew cask install kap`
