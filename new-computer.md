@@ -8,8 +8,8 @@
 
 ## Changelog
 
-1. Set up a new macbook pro in mid 2019?
-2. Wiped and set up same macbook pro April 2020
+1. Set up a new macbook pro in [January 2019](https://github.com/chrisman/knowledge/wiki/new-computer/45bc93a4a03e5a7a093563c980147a4542a5b900)
+2. Wiped and set up same macbook pro April 2020: pretty much the same process. very minor changes.
 
 ## Journal
 
@@ -51,7 +51,7 @@ I just got a new computer! This is what I did!
 
     - [dotfiles](https://github.com/chrisman/dotfiles)
     - vim: `brew install neovim`, install [Plug](https://github.com/junegunn/vim-plug#neovim), `:PlugInstall`
-    - `brew install tmux` and watch it break its own config YET AGAIN
+    - `brew install tmux` and watch it break its own config YET AGAIN. suggestion: get this version working, and then never install a newer version of tmux ever again.
     - `brew install mosh`
     - [install nvm](https://github.com/nvm-sh/nvm#installing-and-updating), install current LTS node.
     - terminal: use Option as Meta key (whyyy is this not the default)
