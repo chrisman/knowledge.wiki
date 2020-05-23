@@ -14,7 +14,17 @@ Put rice in the thing, put water in the thing, and turn the pressure on high for
 
 ## Beans
 
-No soaking. Put dry beans in the thing, add water, turn pressure on high for 20 minutes.
+### No soak
+Put dry beans in the thing, add water, turn pressure on high for 20 minutes.
+
+came out overcooked!
+
+### Soak
+- Soaked for 4 hours
+- HP for 5 minutes (?)
+- QR, drain
+
+came out great!
 
 
 ## Spaghetti and Meatballs
@@ -33,7 +43,13 @@ src: https://detoxinista.com/instant-pot-vegan-quinoa-burrito-bowls/
 
 ## Oatmeal ("Quick" Steel Cut)
 
-1 cup oatmeal to 2 cups liquid. High pressure for 10 minutes
+These are steel cut "quick" oats. I don't know what that means. But.
+
+- 1:3 oats to water ratio
+- HP for 5 minutes
+- NR to allow them to thicken up
+
+Came out good, pretty al dente.
 
 
 ## Scrambled Tofu
