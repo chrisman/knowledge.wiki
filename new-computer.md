@@ -61,3 +61,10 @@ I just got a new computer! This is what I did!
 
     - `brew install slack`
     - my old standby Licecap doesn't work on Catalina, so `brew cask install kap`
+
+4. Later:
+
+    - brew install entr
+    - brew cask install spotify
+    - brew install pandoc
+    - brew install lua luarocks
