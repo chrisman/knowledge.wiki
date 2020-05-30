@@ -67,4 +67,5 @@ I just got a new computer! This is what I did!
     - brew install entr
     - brew cask install spotify
     - brew install pandoc
+    - brew cask install caffeine
     - brew install lua luarocks
