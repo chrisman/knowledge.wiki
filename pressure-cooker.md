@@ -59,6 +59,9 @@ saute some garlic on the searer. Add a block of tofu and smash it all up. (Don't
 
 ## Crisp tofu
 
-Press and drain. Cut a block of tofu into squares. Season with salt and pepper and curry powder and a little cayanne. Put in the air crisper at 330 for 12 minutes
+1. Press and drain.
+2. Cut into cubes. Season (optional)
+3. Put in the air crisper at 390 for 20 minutes
 
-note: not crisp enough. try hotter?
+## Elbow Macaroni
+High pressure for 2 minutes. (Still kind of overcooked?)
