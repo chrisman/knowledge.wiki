@@ -14,6 +14,23 @@ A more conservative means of police reform. I've seen plenty of police say that 
 >
 >  gopher://ascraeus.org/0/phlog/057.txt
 
+### School to Prison Pipeline
+
+Part of defunding the police and limiting the scope and responsibilities of the police is getting the police out of schools.
+
+The presense of police in schools, along with zero tolerance policies, is one of the primary factors contributing to the disproportionate incarceration of young adults and minors from disadvantaged backgrounds and neighborhoods.
+
+Attempts to do this:
+
+- [Denver Public Schools will remove police officers from schools][2020-06-20-dps]
+
+[2020-06-20-dps]: https://denverite.com/2020/06/11/its-official-in-an-attempt-to-short-circuit-systemic-racism-denver-public-schools-will-remove-police-officers-from-schools/?mc_cid=71f54e94b5&mc_eid=41d74ea724
+
+- Further reading
+
+- [How the School-to-Prison Pipeline Works](https://www.teenvogue.com/story/how-the-school-to-prison-pipeline-works)
+- [The school to prison pipeline, explained](http://www.justicepolicy.org/news/8775)
+
 ## Abolishment
 
 A more extreme measure of reforming the police.
@@ -35,5 +52,4 @@ Examples due to cost:
 [2]: https://www.kansascity.com/news/nation-world/national/article221944200.html
 [3]: http://www.wicz.com/story/41704784/deposit-police-department-no-more-broome-sheriffs-to-station-deputy-in-village
 [4]: http://www.wicz.com/story/41704784/deposit-police-department-no-more-broome-sheriffs-to-station-deputy-in-village
-
 
