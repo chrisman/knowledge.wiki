@@ -20,12 +20,13 @@ in order of increasing sketchiness:
 
 1. Your public library - not sketchy and totally awesome! (overdrive.com, worldcat.org)
 2. [gutenberg] and [openlibrary]
-2. [mobilism]
+2. [mobilism] or [z-lib]
 3. Buy it, you cheapskate
 
 [openlibrary]: http://openlibrary.org/
 [gutenberg]: http://gutenberg.org/
 [mobilism]: https://forum.mobilism.org/
+[z-lib]: https://z-lib.org/
 
 ## Converting and creating ebooks
 
