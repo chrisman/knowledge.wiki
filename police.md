@@ -26,7 +26,7 @@ Attempts to do this:
 
 [2020-06-20-dps]: https://denverite.com/2020/06/11/its-official-in-an-attempt-to-short-circuit-systemic-racism-denver-public-schools-will-remove-police-officers-from-schools/?mc_cid=71f54e94b5&mc_eid=41d74ea724
 
-- Further reading
+Further reading
 
 - [How the School-to-Prison Pipeline Works](https://www.teenvogue.com/story/how-the-school-to-prison-pipeline-works)
 - [The school to prison pipeline, explained](http://www.justicepolicy.org/news/8775)
