@@ -22,6 +22,10 @@ resources for a dm
 
         - demonstration: https://www.youtube.com/watch?v=j4Kl6hc1u3Y
 
+- Dice
+
+    - stats: https://anydice.com/
+
 - Maps
 
     - Drawing a cool cross-hatched, hand-drawn looking map: https://probabletrain.itch.io/dungeon-scrawl
@@ -36,7 +40,13 @@ resources for a dm
 
 - Encounter Building
 
-    - 5 Rooms Method for writing encounters: https://www.roleplayingtips.com/5-room-dungeons/
+    - 5x5 Prep: https://www.reddit.com/r/DnDBehindTheScreen/comments/c9e97l/fivebyfive_an_easy_to_use_prep_method/
+
+    - 5 Rooms Dungeon
+
+        - https://www.roleplayingtips.com/5-room-dungeons/
+
+        - https://nerdsonearth.com/2017/12/5-room-dungeon/
 
     - Kobold Fight Club: https://kobold.club/fight/#/encounter-builder
 
@@ -46,9 +56,13 @@ resources for a dm
 
     - Homebrewery: https://homebrewery.naturalcrit.com/
 
+    - Badges: http://www.naturalcrit.com/badges/
+
 - <abbr title="Virtual Table Top">VVT</abbr>
 
     - Token stamper: http://rolladvantage.com/tokenstamp/
+
+    - battlemaps: https://www.reddit.com/r/battlemaps/
 
 - Time tracking
 
