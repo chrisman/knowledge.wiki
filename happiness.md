@@ -2,19 +2,15 @@
 
 ## Assumptions
 
-1. The more good we do, the more good there is in the world, and the more good
-   there is to befall us.
-2. The more bad we do, the more bad there is in the world, and the more bad
-   there is to befall us.
+1. The more good we do, the more good there is in the world, and the more good there is to befall us.
+
+2. The more bad we do, the more bad there is in the world, and the more bad there is to befall us.
 
 ## As a base motivator
 
-From _Delivering Happiness_, a repurposing of the "3 'Why's" (./design.md):
-most life goals, large and small, when questioned with 3 "Why"s lead to an
-ultimate motivation of happiness.
+From _Delivering Happiness_, a repurposing of the "3 'Why's" (./design.md): most life goals, large and small, when questioned with 3 "Why"s lead to an ultimate motivation of happiness.
 
-e.g., I want to be more active. Why? So I can start running again. Why? So I
-can run a marathon. Why? For the feeling of accomplishment, i.e. happiness.
+e.g., I want to be more active. Why? So I can start running again. Why? So I can run a marathon. Why? For the feeling of accomplishment, i.e. happiness.
 
 ## Frameworks
 
@@ -23,8 +19,11 @@ From _Delivering Happiness_
 __Framework 1__
 
 1. Perceived Control
+
 2. Perceived Progress
+
 3. Connectedness
+
 4. Vision: Being part of something bigger than yourself
 
 __Framework 2__
@@ -32,22 +31,29 @@ __Framework 2__
 Simplified Maslow's Hierarchy of Needs, from _Peak_, Chip Conley
 
 + Customer pyramid
+
     1. Meets expectations
     2. Meets desires
     3. Meets unrecognized needs
+
 + Employee pyramid
+
     1. Meaning
     2. Recognition
     3. Money
+
 + Investor pyramid
+
     1. Legacy
     2. Relationship alignment
     3. Transaction alignment
 
 __Framework 3__
 
+```
 Pleasure > Passion > Purpose
 Fleeting ----------> Lasting
+```
 
 ## Vacilando
 

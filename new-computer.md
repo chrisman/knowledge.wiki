@@ -65,7 +65,10 @@ I just got a new computer! This is what I did!
 4. Later:
 
     - brew install entr
+        - btw, entr: https://jvns.ca/blog/2020/06/28/entr/
     - brew cask install spotify
     - brew install pandoc
     - brew cask install caffeine
     - brew install lua luarocks
+
+
