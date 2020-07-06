@@ -1,0 +1,24 @@
+
+a small, highly embeddable scripting language used for configs, making video games.
+
+## Features
+
+- `1` indexed arrays :(
+
+- metatables
+
+## Platforms
+
+- love2d: along with libgosu for ruby (https://www.libgosu.org/), one of the very first video game platforms I tried to write something form. https://love2d.org/
+
+- tic-80: adorable fantasy console with native support for [[fennel]], and built in sprite and music editors. https://tic.computer/
+
+## Languages that compile to lua
+
+- [[fennel]]
+
+## Resources
+
+- The Power of Lua and Mixins, 2014. One of my first exposures to ... the power of lua and mixins. https://github.com/a327ex/blog/issues/2
+
+- A Look at the Design of Lua: https://cacm.acm.org/magazines/2018/11/232214-a-look-at-the-design-of-lua/fulltext

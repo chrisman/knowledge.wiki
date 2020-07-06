@@ -1,0 +1,2 @@
+- write your own: https://justinmeiners.github.io/lc3-vm/
+- write a (toy) jvm: https://zserge.com/posts/jvm/
