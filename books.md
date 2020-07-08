@@ -7,9 +7,7 @@ any sort. Use [goodreads] for that.
 
 ## Organizing
 
-* [Calibre] - useful with [DRM removal plugin]. Possibly the best and
-  most used used single piece of open source software that I use. I should really
-  contribute some time or money 🤔
+* [Calibre] - useful with [DRM removal plugin]. Possibly the best and most used used single piece of open source software that I use. I should really contribute some time or money 🤔
 
 [Calibre]: https://calibre-ebook.com/
 [DRM removal plugin]: https://apprenticealf.wordpress.com/
@@ -19,9 +17,13 @@ any sort. Use [goodreads] for that.
 in order of increasing sketchiness:
 
 1. Your public library - not sketchy and totally awesome! (overdrive.com, worldcat.org)
+
 2. [gutenberg] and [openlibrary]
+
 2. [mobilism] or [z-lib]
+
 2. textbooks from [springer](https://hnarayanan.github.io/springer-books/) [library genesis](http://gen.lib.rus.ec/) [upenn online books](https://onlinebooks.library.upenn.edu/)
+
 3. Buy it, you cheapskate
 
 [openlibrary]: http://openlibrary.org/
