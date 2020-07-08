@@ -58,3 +58,5 @@ Smaller frameworks/boilerplates propriate for most projects:
     > Specificity is not confusing or hard to calculate. ID selectors get 100
     > points, class selectors get 10 points, element selectors get 1 point. The
     > rule with the most points wins, tie-breaker is last to be declared.
+
+- Some neat one-liners for layouts: https://1linelayouts.glitch.me/
