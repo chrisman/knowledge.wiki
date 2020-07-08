@@ -19,3 +19,29 @@ A: PUT is idempotent. POST is not.
 - ftp
 - [[gopher]]
 - [[gemini]]
+
+## CLI Clients
+
+- http://http-prompt.com/
+- https://httpie.org/
+- [[curl]]
+
+## Status Codes
+
+- https://http.cat/
+
+1. Informational responses (100–199)
+2. Successful responses (200–299)
+3. Redirects (300–399)
+4. Client errors (400–499)
+5. Server errors (500–599)
+
+- https://developer.mozilla.org/en-US/docs/Web/HTTP/Status
+
+## Testing APIs
+
+- https://github.com/liyasthomas/postwoman - an open source postman clone
+
+## Other
+
+- httpbin.org - A simple HTTP Request & Response Service.
