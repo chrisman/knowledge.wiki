@@ -5,3 +5,11 @@ And by best, I mean after reading dozens of articles about it (zettel is so hot 
 Spoilers: it's a wiki with little pages and lots of links
 
 https://zk.zettel.page/
+
+## Resources
+
+- Stop Taking Regular Notes; Use a Zettelkasten Instead: https://eugeneyan.com/writing/note-taking-zettelkasten/ 
+
+- Zettelkasten.de: https://zettelkasten.de/
+
+- Thoughts about Zettelkästen: gemini://otrn.org/updates/2020-06-15-zettelkasten.gmi
