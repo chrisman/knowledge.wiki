@@ -7,6 +7,8 @@ a small, highly embeddable scripting language used for configs, making video gam
 
 - metatables
 
+- *extremely* embeddable: you can embed lua inside lua to create a sandbox or a repl. src: https://github.com/bakpakin/Fennel/blob/4510d04d33f0bf85ce5755455df817e8054eabd1/fennel.lua#L2753
+
 ## Platforms
 
 - love2d: along with libgosu for ruby (https://www.libgosu.org/), one of the very first video game platforms I tried to write something form. https://love2d.org/

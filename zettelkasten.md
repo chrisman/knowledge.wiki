@@ -1,0 +1,7 @@
+This is the best implementation I've seen of the zettelkasten method of taking notes.
+
+And by best, I mean after reading dozens of articles about it (zettel is so hot right now) only after browsing this wiki are the benefits of this style of note taking apparent to me.
+
+Spoilers: it's a wiki with little pages and lots of links
+
+https://zk.zettel.page/
