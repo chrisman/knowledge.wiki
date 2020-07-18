@@ -60,7 +60,9 @@ Keep 1:1 logs in a shared document.
 Example 1:
 
 - Beginning 5 - 10%: Share news, status, updates with each other.
+
 - Middle 80 – 90%: Mentor, coach, and sponsor your teammate, and give them feedback.
+
 - Ending 5 - 10%: Wrap up and name action items
 
 (src: https://larahogan.me/resources/Balanced-One-on-Ones.pdf)

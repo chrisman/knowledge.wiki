@@ -69,9 +69,9 @@ Vision > Roadmap > Release Planning > Epics > Sprints > User Stories
 ## Terms
 
 * DOR - Definition of Ready. what is required for a story to be ready
-* MVP - Minimal Viable Product. The smallest unit of value that can be released
-  as a product
+* MVP - Minimal Viable Product. The smallest unit of value that can be released as a product
 * Velocity - the total number of story points in a sprint
+* TACOS - Titles And Ceremonies Only Scrum
 
 ## Sources
 

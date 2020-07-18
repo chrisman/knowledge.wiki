@@ -68,4 +68,7 @@ saute some garlic on the searer. Add a block of tofu and smash it all up. (Don't
 3. Put in the air crisper at 390 for 20 minutes
 
 ## Elbow Macaroni
-High pressure for 2 minutes. (Still kind of overcooked?)
+
+- Low pressure for 3 minutes.
+- Quick release right away or they'll still get overcooked.
+
