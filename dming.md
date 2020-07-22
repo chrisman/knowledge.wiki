@@ -1,8 +1,6 @@
 # DM-ing
 
-> dungeon mastering
-
-resources for a dm
+resources for running a game
 
 - Random generators
 
@@ -21,6 +19,12 @@ resources for a dm
         - overview and resources: https://goblinshenchman.wordpress.com/2018/10/25/2d6-hex-power-flower/
 
         - demonstration: https://www.youtube.com/watch?v=j4Kl6hc1u3Y
+
+- Characters
+
+    - http://www.fastcharacter.com/
+
+    - pregenerated character sheets: http://www.digitaldungeonmaster.com/pre-made-dd-5e-character-sheets.html
 
 - Dice
 
