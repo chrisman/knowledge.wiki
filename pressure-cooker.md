@@ -18,9 +18,7 @@ Takes more like 10 minutes. And a little more water.
 
 ## Black Beans, No Soak
 
-Put dry beans in the thing, cover with an inch of water, turn pressure on high for 20 minutes.
-
-came out overcooked!
+Put dry beans in the thing, cover with an inch of water, turn pressure on high for 12 minutes.
 
 ## Black Beans, Pre Soak
 
