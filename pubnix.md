@@ -1,5 +1,7 @@
 public access unix systems
 
+aka Tildes
+
 ## Links
 
 - tilde.town: a tilde community that I've been a part of since ~2018
@@ -30,4 +32,5 @@ It is probably most useful to start with https://tildeverse.org/members
 
 ## Resources
 
+- Origins of tilde.club: https://medium.com/message/tilde-club-i-had-a-couple-drinks-and-woke-up-with-1-000-nerds-a8904f0a2ebf
 - History and Future of Public Access Unix Systems, cmccabe: https://tilde.town/~cmccabe/online-communities.html

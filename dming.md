@@ -34,9 +34,13 @@ resources for running a game
 
     - Drawing a cool cross-hatched, hand-drawn looking map: https://probabletrain.itch.io/dungeon-scrawl
 
-    - Dungeon generator: https://dungen.app/dungen/
+    - Dungeon generators:
 
-    - Dungeon generator: https://watabou.itch.io/one-page-dungeon
+        - https://dungen.app/dungen/
+
+        - https://watabou.itch.io/one-page-dungeon
+
+        - https://donjon.bin.sh/d20/dungeon/
 
     - Card-tographic manual dungeon generation: https://koboldpress.com/howling-tower-cardtography/
 
@@ -52,6 +56,8 @@ resources for running a game
 
         - https://nerdsonearth.com/2017/12/5-room-dungeon/
 
+    - CR estimating: https://imgur.com/a/qXl5v
+
     - Kobold Fight Club: https://kobold.club/fight/#/encounter-builder
 
     - Tactics: https://www.themonstersknow.com/
@@ -60,7 +66,9 @@ resources for running a game
 
     - Homebrewery: https://homebrewery.naturalcrit.com/
 
-    - Badges: http://www.naturalcrit.com/badges/
+    - Badges/achievements: http://www.naturalcrit.com/badges/ note: I started just making them from scratch for more customization, but this is a good starting template
+
+    - better icons for badges: https://game-icons.net/
 
 - <abbr title="Virtual Table Top">VVT</abbr>
 
