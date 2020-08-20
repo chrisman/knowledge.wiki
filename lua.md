@@ -1,3 +1,4 @@
+# lua
 
 a small, highly embeddable scripting language used for configs, making video games.
 
@@ -8,6 +9,8 @@ a small, highly embeddable scripting language used for configs, making video gam
 - metatables
 
 - *extremely* embeddable: you can embed lua inside lua to create a sandbox or a repl. src: https://github.com/bakpakin/Fennel/blob/4510d04d33f0bf85ce5755455df817e8054eabd1/fennel.lua#L2753
+
+- coroutines
 
 ## Platforms
 

@@ -20,6 +20,8 @@ resources for running a game
 
         - demonstration: https://www.youtube.com/watch?v=j4Kl6hc1u3Y
 
+    - tables generator / roller: https://meanderingbanter.blogspot.com/2019/12/automatic-list-to-html-translator-v3.html
+
 - Characters
 
     - http://www.fastcharacter.com/
@@ -79,3 +81,7 @@ resources for running a game
 - Time tracking
 
     - aglet: http://aglet.io/tools/timekeeper/
+
+- Player safety
+
+    - Safety mechanisms: https://www.bigbadcon.com/safety-mechanisms/
