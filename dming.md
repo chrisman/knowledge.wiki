@@ -64,6 +64,12 @@ resources for running a game
 
     - Tactics: https://www.themonstersknow.com/
 
+    - paragon monsters:
+
+        - https://www.giffyglyph.com/monstermaker/rules/paragon_actions.html
+
+        - https://theangrygm.com/return-of-the-son-of-the-dd-boss-fight-now-in-5e/
+
 - Handouts
 
     - Homebrewery: https://homebrewery.naturalcrit.com/
