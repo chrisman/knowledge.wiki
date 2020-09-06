@@ -7,3 +7,8 @@ you are a builder of:
 2. process
 
 3. product
+
+## Related topics
+
+[mentoring](mentoring) [coaching](coaching) [one on one](one-on-one) [feedback](feedback) [leadership](leadership)
+

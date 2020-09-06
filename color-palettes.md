@@ -1,3 +1,0 @@
-- https://www.color-hex.com/color-palettes/
-- https://www.colourlovers.com/
-- https://coolors.co/ -- also features creating palettes from uploaded images

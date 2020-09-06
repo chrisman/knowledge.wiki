@@ -33,6 +33,7 @@ __Vocabulary__
 * reddit - <https://www.reddit.com/r/Esperanto/> - also has a chatroom!
 * ~verda-chan - <http://8ch.net/esperanto/index.html>~ 8chan lost its hosting for being [a cesspool of hate](https://blog.cloudflare.com/terminating-service-for-8chan/)
 * vikipedio - <https://eo.wikipedia.org/>
+* vikinovajxoj - <https://eo.wikinews.org/wiki/%C4%88efpa%C4%9Do>
 * mastodon instance - <https://esperanto.masto.host/>
 * JuTubistoj
     * Evildea - <https://www.youtube.com/channel/UCmkhn3JfgRGeLfRMVa9yUvQ>
