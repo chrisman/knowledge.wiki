@@ -76,6 +76,10 @@ The First Stage of Analytical Reading, or Rules for Finding What a Book Is About
 
 ## More rules for analytical reading
 
+about terms and propositions, penetrating beneath the surface of language
+
+interpretive reading
+
 5. Find the important words and through them come to terms with the author
 
 6. Mark the most important sentences in a book and discover the propositions they contain.
