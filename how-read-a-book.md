@@ -2,6 +2,12 @@
 
 The purpose of this book to teach readers to make books teach them well so that they can progress from a state of knowing less to a state of knowing more.
 
+## Why I picked it up
+
+I think I had heard of this book before, but I grabbed a copy and started reading it in earnest after reading How To Read A Code by Jonas:
+
+https://www.iamjonas.me/2020/08/how-to-read-code.html
+
 ## There are three reasons to read a book
 
 1. Entertainment
