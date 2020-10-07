@@ -91,3 +91,8 @@ resources for running a game
 - Player safety
 
     - Safety mechanisms: https://www.bigbadcon.com/safety-mechanisms/
+
+- Orgnaization
+    - Trello:
+        - https://trello.com/b/7Qcxt5eT/dd-campaign-planner-for-beginners
+        - https://trello.com/b/njma4lYH/dd-campaign-planning

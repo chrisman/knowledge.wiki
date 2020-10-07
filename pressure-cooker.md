@@ -18,7 +18,7 @@ Takes more like 10 minutes. And a little more water.
 
 ## Black Beans, No Soak
 
-Put dry beans in the thing, cover with an inch of water, turn pressure on high for 12 minutes.
+Put dry beans in the thing, cover with an inch of water, turn pressure on high for ~25 minutes. Quick release.
 
 ## Black Beans, Pre Soak
 
@@ -47,9 +47,9 @@ src: https://detoxinista.com/instant-pot-vegan-quinoa-burrito-bowls/
 
 These are steel cut "quick" oats. I don't know what that means. But.
 
-- 1:3 oats to water ratio
-- HP for 5 minutes
-- NR to allow them to thicken up
+- 1:2 oats to water ratio
+- LP for 3 minutes
+- quick release
 
 Came out good, pretty al dente.
 

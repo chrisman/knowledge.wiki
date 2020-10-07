@@ -13,5 +13,6 @@ Funny enough (because it far predates the modern use of the buzzword "fediverse"
 
 ## Articles
 
+- https://runyourown.social/
 - https://torresjrjr.com/archive/2020-07-19-guide-to-the-fediverse
 - https://drewdevault.com/2020/09/20/The-potential-of-federation.html
