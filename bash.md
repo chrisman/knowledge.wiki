@@ -83,3 +83,11 @@ Reverse a diff
 ```bash
 patch -R < patchfile
 ```
+
+## converting images
+
+make some weird lo-res images:
+
+```bash
+convert img.png +dither -remap netscape: convert_img.png
+```

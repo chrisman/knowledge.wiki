@@ -70,3 +70,9 @@ saute some garlic on the searer. Add a block of tofu and smash it all up. (Don't
 - Low pressure for 3 minutes.
 - Quick release right away or they'll still get overcooked.
 
+## Hard Boiled Eggs
+
+- Cup of water in the bottom
+- Eggs on the steam rack
+- 6 min. HP + QR
+- Ice bath, and peel
