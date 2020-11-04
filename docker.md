@@ -1,0 +1,13 @@
+# Docker
+
+Dockerize all the things: https://github.com/DrewDahlman/dockerize-all-the-things
+
+Tips for lean containers: https://dev.to/sammyvimes/docker-on-a-diet-1n6j
+
+## Not Docker
+
+Why not docker? Alternatives (podman) don't require root access.
+
+- Not Docker: https://towardsdatascience.com/its-time-to-say-goodbye-to-docker-5cfec8eff833
+
+- Not Docker Hub: https://jjasghar.github.io/blog/2020/10/30/how-to-use-skopeo-to-migrate-off-dockerhub/

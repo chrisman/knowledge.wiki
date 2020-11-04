@@ -53,6 +53,12 @@ These are steel cut "quick" oats. I don't know what that means. But.
 
 Came out good, pretty al dente.
 
+## Oatmeal (Steel Cut Oats)
+
+- 1:2.5 oats to water
+- LP for 6 min
+- QR
+
 
 ## Scrambled Tofu
 
@@ -76,3 +82,15 @@ saute some garlic on the searer. Add a block of tofu and smash it all up. (Don't
 - Eggs on the steam rack
 - 6 min. HP + QR
 - Ice bath, and peel
+
+## Spaghetti Squash
+
+- Cut in half, scoop out flesh and seeds
+- Pour 1c. water in bottom, place halves on trivet
+- HP 8 min, QR
+
+
+## Farro
+
+- 1:2.5 farro:water
+- 7 min HP, 7 min NR, QR

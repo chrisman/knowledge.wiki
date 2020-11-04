@@ -104,3 +104,14 @@ echo "notes" >> ./.git/info/exclude
 * oh-my-zsh git plugin cheatsheet: <https://github.com/robbyrussell/oh-my-zsh/wiki/Plugin:git>
 * advanced git aliases: <https://github.com/jlegrone/git-config>
 * flight rules: <https://github.com/k88hudson/git-flight-rules>
+
+## git send-email
+
+The Fork + Pull Request model was pioneered by GitHub, and copied by other git hosts, to keep you in the browser.
+
+Git was originally designed to be used by email patches and, optionally, using a listserv.
+
+See:
+
+- git email as a contributer: https://sourcehut.org/blog/2020-10-29-how-mailing-lists-prevent-censorship/
+- as a maintainer: https://man.sr.ht/git.sr.ht/send-email.md

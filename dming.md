@@ -22,6 +22,8 @@ resources for running a game
 
     - tables generator / roller: https://meanderingbanter.blogspot.com/2019/12/automatic-list-to-html-translator-v3.html
 
+    - https://donjon.bin.sh/5e//
+
 - Characters
 
     - http://www.fastcharacter.com/
