@@ -24,6 +24,8 @@ resources for running a game
 
     - https://donjon.bin.sh/5e//
 
+    - https://talkingheads.rosebud.ai/
+
 - Characters
 
     - http://www.fastcharacter.com/

@@ -21,7 +21,7 @@ Principles:
 Foundations:
 
 1. Comprehensive configuration management
-2. Continuous Integration
+2. [Continuous Integration](Continuous Integration)
 3. Continuous Testing
 
 Trunk based development is a direct indicator of performance? I remain dubious about trunk based git flow.
