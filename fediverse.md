@@ -6,6 +6,7 @@ a cutesy name for a umbrella of services running on the [ActivityPub](ActivityPu
 - pixelfed, image sharing (a la instagram)
 - peertube, video (a la youtube)
 - funkwhale, music (a la spotify)
+- write.as, blogging (a la ... blogger?)
 
 The name refers to the fact that the services are *federated* and not centralized.
 

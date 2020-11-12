@@ -20,6 +20,8 @@ Takes more like 10 minutes. And a little more water.
 
 Put dry beans in the thing, cover with an inch of water, turn pressure on high for ~25 minutes. Quick release.
 
+If you soak them even a little bit, try 20 minutes.
+
 ## Black Beans, Pre Soak
 
 - Soaked for 4 hours

@@ -1,0 +1,16 @@
+# The C Language
+
+I blogged about it once here:
+
+=> gemini://breadpunk.club/~bakersdozen/gemlog/6.gmi
+
+## Tutorials / Guides / Books
+
+- https://en.wikibooks.org/wiki/C_Programming
+- http://www.buildyourownlisp.com/
+
+## Examples
+
+- among-sus https://tildegit.org/tildeverse/among-sus
+- a gemini client written for Plan 9 https://git.sr.ht/~ft/gemnine/tree/master/gemnine.h
+- another gemini client https://sr.ht/~trufas/microgem/

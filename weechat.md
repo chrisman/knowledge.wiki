@@ -50,3 +50,7 @@ to get a little screen real estate back by hiding the buffer and nick lists.
 - `/bar show|hide buflist`
 
 - `/bar show|hide nicklist`
+
+## SASL
+
+- https://freenode.net/kb/answer/weechat
