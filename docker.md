@@ -11,3 +11,5 @@ Why not docker? Alternatives (podman) don't require root access.
 - Not Docker: https://towardsdatascience.com/its-time-to-say-goodbye-to-docker-5cfec8eff833
 
 - Not Docker Hub: https://jjasghar.github.io/blog/2020/10/30/how-to-use-skopeo-to-migrate-off-dockerhub/
+
+- Podman: https://developers.redhat.com/blog/2020/11/19/transitioning-from-docker-to-podman/

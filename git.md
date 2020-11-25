@@ -115,6 +115,7 @@ See:
 
 - git email as a contributer: https://sourcehut.org/blog/2020-10-29-how-mailing-lists-prevent-censorship/
 - as a maintainer: https://man.sr.ht/git.sr.ht/send-email.md
+- Decentralized Collaboration http://www.lambdacreate.com/posts/17
 
 ## Hooks
 

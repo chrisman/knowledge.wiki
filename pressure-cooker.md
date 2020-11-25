@@ -96,3 +96,9 @@ saute some garlic on the searer. Add a block of tofu and smash it all up. (Don't
 
 - 1:2.5 farro:water
 - 7 min HP, 7 min NR, QR
+
+## French Fries
+
+- shred up some potatoes.
+- HP 3 min, QR
+- air fry at 400 for 20 minutes. Shake em up often.
