@@ -10,6 +10,7 @@
 
 1. Set up a new macbook pro in [January 2019](https://github.com/chrisman/knowledge/wiki/new-computer/45bc93a4a03e5a7a093563c980147a4542a5b900)
 2. Wiped and set up same macbook pro April 2020: pretty much the same process. very minor changes.
+3. New work computer December 2020
 
 ## Journal
 
