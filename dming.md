@@ -26,6 +26,8 @@ resources for running a game
 
     - https://talkingheads.rosebud.ai/
 
+    - titan: https://repl.it/@andrian/Forgotten-BeastTitan-Generator-for-DnD-5e-v-082#main.py
+
 - Characters
 
     - http://www.fastcharacter.com/
