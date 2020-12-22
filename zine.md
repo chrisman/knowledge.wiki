@@ -12,6 +12,7 @@ neat open images and stuff:
 - https://www.si.edu/openaccess/
 - https://www.metmuseum.org/blogs/digital-underground/2017/open-access-at-the-met
 - https://publicdomainreview.org/
+- https://www.artic.edu/collection?q=dream&is_public_domain=1
 
 more: http://rpgideas.com/index.php/2020/01/15/zine-quest-ii-resources/
 
