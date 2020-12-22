@@ -26,3 +26,7 @@ Goals:
 1. Have fun
 2. Improve skills
 3. Measure progress in ranking
+
+## Other
+
+- https://healeycodes.com/building-my-own-chess-engine/
