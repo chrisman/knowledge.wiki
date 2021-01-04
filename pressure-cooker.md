@@ -13,7 +13,11 @@ Put rice in the thing, put water in the thing, and turn the pressure on high for
 
 ## Brown Rice
 
-Takes more like 10 minutes. And a little more water.
+1:1 rice and liquid.
+
+HP 10 minutes
+
+Natural Release
 
 
 ## Black Beans, No Soak
