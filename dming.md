@@ -28,6 +28,8 @@ resources for running a game
 
     - titan: https://repl.it/@andrian/Forgotten-BeastTitan-Generator-for-DnD-5e-v-082#main.py
 
+    - one page dungeon: https://watabou.itch.io/one-page-dungeon
+
 - Characters
 
     - http://www.fastcharacter.com/
