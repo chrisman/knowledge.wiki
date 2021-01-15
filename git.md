@@ -113,6 +113,7 @@ Git was originally designed to be used by email patches and, optionally, using a
 
 See:
 
+- tutorial: https://git-send-email.io/
 - git email as a contributer: https://sourcehut.org/blog/2020-10-29-how-mailing-lists-prevent-censorship/
 - as a maintainer: https://man.sr.ht/git.sr.ht/send-email.md
 - Decentralized Collaboration http://www.lambdacreate.com/posts/17
