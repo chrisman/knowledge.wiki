@@ -1,0 +1,2 @@
+- intermittens: https://discordia.fandom.com/wiki/Intermittens
+- tarot: http://dh.elsewhere.org/ddeck/description.txt
