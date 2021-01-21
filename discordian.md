@@ -1,2 +1,9 @@
 - intermittens: https://discordia.fandom.com/wiki/Intermittens
 - tarot: http://dh.elsewhere.org/ddeck/description.txt
+
+
+- https://wiki.s23.org/wiki/Main_Page
+- https://principiadiscordia.com/
+- https://discordia.fandom.com/wiki/Discordipedia
+- https://nmrk2359.wixsite.com/dolmmm
+- http://discordia.loveshade.org/main.html
