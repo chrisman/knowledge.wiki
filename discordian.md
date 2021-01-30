@@ -7,3 +7,4 @@
 - https://discordia.fandom.com/wiki/Discordipedia
 - https://nmrk2359.wixsite.com/dolmmm
 - http://discordia.loveshade.org/main.html
+- https://www.libraryoferis.org/
