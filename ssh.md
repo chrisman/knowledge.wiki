@@ -44,4 +44,9 @@ ssh -fNL 6667:localhost:6667 user@town
 ssh -L 12345:localhost:12345 user@tilde.town
 ```
 
-more: http://tilde.town/wiki/socializing/intranet.html
+## Resources
+
+- http://tilde.town/wiki/socializing/intranet.html
+- https://unix.stackexchange.com/questions/46235/how-does-reverse-ssh-tunneling-work/118650#118650
+- https://robotmoon.com/ssh-tunnels/
+- http://dirk-loss.de/ssh-port-forwarding.htm

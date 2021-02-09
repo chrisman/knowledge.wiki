@@ -27,3 +27,8 @@ a small, highly embeddable scripting language used for configs, making video gam
 - The Power of Lua and Mixins, 2014. One of my first exposures to ... the power of lua and mixins. https://github.com/a327ex/blog/issues/2
 
 - A Look at the Design of Lua: https://cacm.acm.org/magazines/2018/11/232214-a-look-at-the-design-of-lua/fulltext
+
+## Lua and neovim
+
+- https://icyphox.sh/blog/nvim-lua/
+- https://github.com/nanotee/nvim-lua-guide
