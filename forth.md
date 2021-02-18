@@ -2,4 +2,5 @@
 
 it's forth!
 
-http://forth.works/doc.html
+- http://forth.works/doc.html
+- http://www.murphywong.net/hello/simple.htm
