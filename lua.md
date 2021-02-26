@@ -18,6 +18,8 @@ a small, highly embeddable scripting language used for configs, making video gam
 
 - tic-80: adorable fantasy console with native support for [[fennel]], and built in sprite and music editors. https://tic.computer/
 
+    - https://notabug.org/selfsame/aaa
+
 ## Languages that compile to lua
 
 - [[fennel]]
