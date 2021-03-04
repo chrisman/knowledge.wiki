@@ -127,6 +127,10 @@ __DRM__
 To bypass Overdrive DRM in library books, simply copy the contents of `My
 Media\My Audiobooks` somewhere else
 
+## Resources / Further Reading
+
+- https://rgoswami.me/posts/my-life-in-eink/
+
 ## Graph
 
 Which books lead to reading which other books?
