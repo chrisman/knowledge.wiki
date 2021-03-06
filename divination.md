@@ -15,3 +15,7 @@ https://nietzschemanteion.com/
 This being a guide on practical cut-up technique:
 
 https://www.eadeverell.com/cut-up/
+
+i-ching
+
+http://baharna.com/iching/legge/
