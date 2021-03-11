@@ -9,3 +9,5 @@ a modern c replacement: https://ziglang.org/
 ## other
 
 - https://dev.to/kristoff_it/zig-makes-go-cross-compilation-just-work-29ho
+- https://lobste.rs/s/eppfav/why_i_rewrote_my_rust_keyboard_firmware
+- https://devlog.hexops.com/2021/zig-parser-combinators-and-why-theyre-awesome
