@@ -86,11 +86,13 @@ resources for running a game
 
     - better icons for badges: https://game-icons.net/
 
-- <abbr title="Virtual Table Top">VVT</abbr>
+- virtual table top
 
     - Token stamper: http://rolladvantage.com/tokenstamp/
 
     - battlemaps: https://www.reddit.com/r/battlemaps/
+
+    - battlemaps: https://www.reddit.com/r/Roll20/
 
 - Time tracking
 
