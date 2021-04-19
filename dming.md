@@ -2,6 +2,8 @@
 
 resources for running a game
 
+- https://5e.tools
+
 - Random generators
 
     - Names: https://www.behindthename.com/random/
@@ -21,6 +23,8 @@ resources for running a game
         - demonstration: https://www.youtube.com/watch?v=j4Kl6hc1u3Y
 
     - tables generator / roller: https://meanderingbanter.blogspot.com/2019/12/automatic-list-to-html-translator-v3.html
+
+    - decmillesial surge table: https://hideous.github.io/#
 
     - https://donjon.bin.sh/5e//
 
