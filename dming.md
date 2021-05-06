@@ -34,6 +34,8 @@ resources for running a game
 
     - one page dungeon: https://watabou.itch.io/one-page-dungeon
 
+    - urban exploration: https://www.unlawful.games/2021/05/d100-derelict-urban-location-generator.html
+
 - Characters
 
     - http://www.fastcharacter.com/

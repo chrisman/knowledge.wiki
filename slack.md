@@ -5,6 +5,7 @@
 - Core belief and main pursuit of the [SubGenii](http://www.subgenius.com/)
 - a [Linux distro](http://www.slackware.com/)
 - core concept of [Elastic Leadership](https://github.com/chrisman/knowledge/wiki/leadership#elastic-leadership)
+- https://fs.blog/2021/05/slack/
 
 ## Slack (Tool)
 
