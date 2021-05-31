@@ -36,6 +36,8 @@ resources for running a game
 
     - urban exploration: https://www.unlawful.games/2021/05/d100-derelict-urban-location-generator.html
 
+    - fantasy map generator: https://azgaar.github.io/Fantasy-Map-Generator/
+
 - Characters
 
     - http://www.fastcharacter.com/

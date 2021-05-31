@@ -18,8 +18,15 @@ neat open images and stuff:
 - https://www.oldbookillustrations.com/
 - https://www.rawpixel.com/category/53/public-domain
 - https://www.si.edu/openaccess/
+- https://artvee.com/
+- https://docs.google.com/document/d/1Zj0ZyVCnUOXCsD2zwzwO-lGfHJRLzmIqpHVvLn_3DiM/edit
 
 more: http://rpgideas.com/index.php/2020/01/15/zine-quest-ii-resources/
 
-
 mega post: https://caradocgames.com/zine-quest/
+
+Layout and design:
+
+- https://www.technicalgrimoire.com/david/2019/08/jalopyresources
+- https://www.theexplorersco.com/home/2019/7/20/exploring-layout
+- https://www.technicalgrimoire.com/david/2019/11/jalopyzine

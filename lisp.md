@@ -10,8 +10,9 @@ Fennel is a smol lisp that compiles to [[Lua]] and so is ideal for the stuff Lua
 - https://oli.me.uk/neovim-configuration-and-plugins-in-fennel-lisp/
 - https://github.com/Olical/aniseed
 
-## Books
+## Books and resources
 
+- https://dev.to/goober99/learn-racket-by-example-gui-programming-3epm
 - http://www.gigamonkeys.com/book/ (and https://spxy.org/cc/clpc/)
 - http://landoflisp.com/
 - https://www.realmofracket.com/
