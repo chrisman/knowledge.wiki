@@ -24,6 +24,10 @@ a small, highly embeddable scripting language used for configs, making video gam
 
 - [[fennel]]
 
+## Coroutines
+
+- http://www.jonathanfischer.net/lua-coroutines/
+
 ## Resources
 
 - The Power of Lua and Mixins, 2014. One of my first exposures to ... the power of lua and mixins. https://github.com/a327ex/blog/issues/2

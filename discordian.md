@@ -8,3 +8,4 @@
 - https://nmrk2359.wixsite.com/dolmmm
 - http://discordia.loveshade.org/main.html
 - https://www.libraryoferis.org/
+- https://revengerists.fandom.com/wiki/The_Revengerists_Consortium_of_Stuff_Wiki
