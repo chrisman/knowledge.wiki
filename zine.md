@@ -20,6 +20,8 @@ neat open images and stuff:
 - https://www.si.edu/openaccess/
 - https://artvee.com/
 - https://docs.google.com/document/d/1Zj0ZyVCnUOXCsD2zwzwO-lGfHJRLzmIqpHVvLn_3DiM/edit
+- https://www.oldbookillustrations.com/
+- https://www.flickr.com/groups/14728283@N25/
 
 more: http://rpgideas.com/index.php/2020/01/15/zine-quest-ii-resources/
 
