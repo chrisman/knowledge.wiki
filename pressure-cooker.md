@@ -99,10 +99,16 @@ saute some garlic on the searer. Add a block of tofu and smash it all up. (Don't
 ## Farro
 
 - 1:2.5 farro:water
-- 7 min HP, 7 min NR, QR
+- 7 min HP, QR
 
 ## French Fries
 
 - shred up some potatoes.
-- HP 3 min, QR
 - air fry at 400 for 20 minutes. Shake em up often.
+
+## Burgers and Fries
+
+- put frozen french fries in the basket, and frozen beyond/impossible burgers on a rack in the basket
+- air fry at 400 for a couple minutes
+- finish off with bake/roast at ~360
+- check often: fries and/or burgers might finish before the other
