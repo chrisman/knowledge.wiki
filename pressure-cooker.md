@@ -112,3 +112,7 @@ saute some garlic on the searer. Add a block of tofu and smash it all up. (Don't
 - air fry at 400 for a couple minutes
 - finish off with bake/roast at ~360
 - check often: fries and/or burgers might finish before the other
+
+## Green Lentils
+
+LP 6 min, NR
