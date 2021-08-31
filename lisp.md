@@ -22,3 +22,7 @@ Fennel is a smol lisp that compiles to [[Lua]] and so is ideal for the stuff Lua
 ## Culture
 
 - Read-Eval-Print-λove: http://readevalprintlove.fogus.me/
+
+## Other
+
+- https://www.grammarly.com/blog/engineering/running-lisp-in-production/
