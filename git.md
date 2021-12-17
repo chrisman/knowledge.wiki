@@ -104,6 +104,7 @@ echo "notes" >> ./.git/info/exclude
 * oh-my-zsh git plugin cheatsheet: <https://github.com/robbyrussell/oh-my-zsh/wiki/Plugin:git>
 * advanced git aliases: <https://github.com/jlegrone/git-config>
 * flight rules: <https://github.com/k88hudson/git-flight-rules>
+* ours vs theirs: <https://nitaym.github.io/ourstheirs/>
 
 ## git send-email
 
