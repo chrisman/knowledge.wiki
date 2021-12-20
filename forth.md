@@ -19,3 +19,4 @@ it's forth!
 - https://wiki.xxiivv.com/site/forth.html
 - https://txt.eli.li/pb/guava/crazy-ed.html
 - https://felix.plesoianu.ro/languages/forth/ripen/index.html
+- https://git.sr.ht/~eli_oat/guava
