@@ -8,6 +8,7 @@ See: https://chrisman.github.io/3.html
 More:
 
 - http://nuclear.mutantstargoat.com/articles/make/#writing-install-uninstall-rules
+- https://makefiletutorial.com/
 
 
 

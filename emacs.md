@@ -49,3 +49,4 @@ Spacemacs is too magic. I don't like not knowing how to edit my config file or d
 ## Resources
 
 - https://www.murilopereira.com/how-to-open-a-file-in-emacs/
+- https://karthinks.com/software/avy-can-do-anything/

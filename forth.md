@@ -3,6 +3,7 @@
 it's forth!
 
 - Retro
+    - landing site: http://retroforth.net/
     - docs: http://forth.works/doc.html
     - glossary: http://forthworks.com:9999/
     - examples: http://retroforth.org/examples
@@ -20,3 +21,7 @@ it's forth!
 - https://txt.eli.li/pb/guava/crazy-ed.html
 - https://felix.plesoianu.ro/languages/forth/ripen/index.html
 - https://git.sr.ht/~eli_oat/guava
+
+## Combinators
+
+Turns out combinators are pretty much the same thing as concatenative languages like forth. src: https://doisinkidney.com/posts/2020-10-17-ski.html
