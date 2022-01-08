@@ -13,4 +13,5 @@ thrower: `nc <address> 4444 < myfile`
 
 ## resources
 
-https://www.digitalocean.com/community/tutorials/how-to-use-netcat-to-establish-and-test-tcp-and-udp-connections-on-a-vps
+- https://www.digitalocean.com/community/tutorials/how-to-use-netcat-to-establish-and-test-tcp-and-udp-connections-on-a-vps
+- https://en.wikipedia.org/wiki/Netcat

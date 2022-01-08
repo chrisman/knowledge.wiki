@@ -61,4 +61,5 @@ src: https://minimul.com/increased-developer-productivity-with-tmux-part-5.html
 
 ## Resources
 
-shortcuts and cheatsheet: https://gist.github.com/MohamedAlaa/2961058
+- shortcuts and cheatsheet: https://gist.github.com/MohamedAlaa/2961058
+- https://leanpub.com/the-tao-of-tmux/read
