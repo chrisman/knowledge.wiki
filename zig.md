@@ -12,3 +12,4 @@ a modern c replacement: https://ziglang.org/
 - https://lobste.rs/s/eppfav/why_i_rewrote_my_rust_keyboard_firmware
 - https://devlog.hexops.com/2021/zig-parser-combinators-and-why-theyre-awesome
 - https://kristoff.it/blog/maintain-it-with-zig/
+- https://zig.news/ranciere/zoltan-a-minimalist-lua-binding-4mp4
