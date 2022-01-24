@@ -21,6 +21,10 @@ flow is this:
 2. edit video?
 3. do the script
 
-requirements:
+## requirements
 
 `brew install ffmpeg gifsicle`
+
+## resources
+
+- https://gist.github.com/dergachev/4627207
