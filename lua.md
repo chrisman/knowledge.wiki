@@ -27,6 +27,7 @@ a small, highly embeddable scripting language used for configs, making video gam
 ## Coroutines
 
 - http://www.jonathanfischer.net/lua-coroutines/
+- https://github.com/andreyorst/fennel-async/blob/main/async.fnl
 
 ## Resources
 
