@@ -1,16 +1,22 @@
+# language
+
+:index:
+
 ## Human languages
 
 - [[spanish]]
 - [[esperanto]]
+- 
 
 ## Programming languages
 
-- [lua](lua)
-- [fennel](fennel)
-- [lisp](lisp)
 - [[rust]]
+- [fennel](fennel)
+- [go](go)
+- [lisp](lisp)
+- [lua](lua)
 - [prolog](prolog)
 
-### Language Design
+## Language Design
 
 - https://craftinginterpreters.com/contents.html

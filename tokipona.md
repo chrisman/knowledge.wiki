@@ -1,5 +1,7 @@
 # toki pona
 
+:language:
+
 the language of good
 
 - https://jprogr.github.io/TokiPonaDictionary/

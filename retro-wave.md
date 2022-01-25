@@ -1,4 +1,4 @@
-# Retro wave text
+# Retro wave
 
 https://m.photofunia.com/effects/retro-wave
 https://textpro.me/80-s-retro-neon-text-effect-online-979.html

@@ -1,4 +1,4 @@
-# DM-ing
+# dming
 
 resources for running a game
 

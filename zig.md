@@ -1,5 +1,7 @@
 # zig
 
+:language:
+
 a modern c replacement: https://ziglang.org/
 
 ## examples

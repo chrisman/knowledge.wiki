@@ -1,4 +1,6 @@
-> a migration journal
+# new computer
+
+> a migration journal and checklist
 
 ## Goal
 

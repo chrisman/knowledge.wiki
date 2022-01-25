@@ -1,3 +1,5 @@
-# Object-Relational Mapping
+# ORM
 
-https://www.prisma.io/dataguide/database-tools/top-nodejs-orms-query-builders-and-database-libraries-in-2020
+Object Relational Mapping
+
+- https://www.prisma.io/dataguide/database-tools/top-nodejs-orms-query-builders-and-database-libraries-in-2020

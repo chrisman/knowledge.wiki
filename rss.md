@@ -1,4 +1,6 @@
-# Really Simple Syndication
+# rss
+
+Really Simple Syndication
 
 RSS is awesome
 
@@ -21,3 +23,7 @@ RSS is more relaxing and peaceful.
 ## Testimonials
 
 - https://www.stevegattuso.me/2020/11/30/self-host-rss.html
+
+## Other
+
+- https://git.tilde.town/dozens/gardener

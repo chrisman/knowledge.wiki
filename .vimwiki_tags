@@ -1,0 +1,14 @@
+!_TAG_FILE_FORMAT	2
+!_TAG_FILE_SORTED	1
+!_TAG_OUTPUT_MODE	vimwiki-tags
+!_TAG_PROGRAM_AUTHOR	Vimwiki
+!_TAG_PROGRAM_NAME	Vimwiki Tags
+!_TAG_PROGRAM_URL	https://github.com/vimwiki/vimwiki
+!_TAG_PROGRAM_VERSION	2.5
+book	thinking-forth.md	3;"	vimwiki:thinking-forth\tthinking-forth#Thinking Forth
+forth	thinking-forth.md	3;"	vimwiki:thinking-forth\tthinking-forth#Thinking Forth
+index	language.md	3;"	vimwiki:language\tlanguage#language
+language	esperanto.md	3;"	vimwiki:esperanto\tesperanto#Esperanto
+language	spanish.md	3;"	vimwiki:spanish\tspanish#Spanish
+language	tokipona.md	3;"	vimwiki:tokipona\ttokipona#toki pona
+language	zig.md	3;"	vimwiki:zig\tzig#zig

@@ -1,6 +1,6 @@
 # Spanish
 
-Tags: [#language](language)
+:language:
 
 I'm studying Latin American Spanish
 

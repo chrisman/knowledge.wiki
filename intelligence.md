@@ -1,3 +1,5 @@
+# intelligence
+
 ## Animals using tools
 
 _Are We Smart Enough to Know How Smart Animals Are?_, Frans de Waal

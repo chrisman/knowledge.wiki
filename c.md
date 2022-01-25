@@ -1,4 +1,6 @@
-# The C Language
+# c
+
+The C Language
 
 I blogged about it once here:
 

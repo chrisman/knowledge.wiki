@@ -1,5 +1,7 @@
 # Thinking Forth
 
+:forth:book:
+
 A Language and Philosophy for Solving Problems
 
 by Leo Brodie

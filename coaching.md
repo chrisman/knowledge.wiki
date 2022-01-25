@@ -1,3 +1,5 @@
+# coaching
+
 - Asking open ended questions, and reflecting. (Not giving advice.)
 - not [[mentoring]]
 

@@ -1,3 +1,5 @@
+# happiness
+
 .. is a useless pursuit. Just concentrate on doing good work.
 
 ## Assumptions

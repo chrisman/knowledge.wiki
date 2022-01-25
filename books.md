@@ -1,4 +1,4 @@
-# 📚
+# Books 📚
 
 On collecting, organizing, converting, obtaining books. Not book discussion of
 any sort. Use [goodreads] for that.

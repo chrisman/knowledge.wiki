@@ -1,4 +1,4 @@
-# Code Signing #
+# Code Signing
 
 You need three things to sign an iOS app:
 

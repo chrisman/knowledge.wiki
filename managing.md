@@ -1,3 +1,5 @@
+# managing
+
 as a manager you are still a builder.
 
 you are a builder of:

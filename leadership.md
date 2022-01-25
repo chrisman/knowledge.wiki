@@ -1,3 +1,5 @@
+# leadership
+
 > How to be a leader
 
 TODO: a lot of this needs to be broken out into separate pages: management, change, etc
