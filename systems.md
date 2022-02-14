@@ -16,3 +16,8 @@ Feedback is time travel. It can only describe what happened. Adjustment based on
 Delays: A delay in a balancing feedback loop makes a system likely to oscillate.
 
 "High leverage, wrong direction" -- the car dealer found a highly effective lever, but pulled it in the wrong direction by shortening her delays, and worsened her oscillations. She flattened her curves by *increasing* the delay.
+
+
+## Resources
+
+- https://ncase.me/loopy/
