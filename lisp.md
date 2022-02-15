@@ -20,6 +20,7 @@ Fennel is a smol lisp that compiles to [[Lua]] and so is ideal for the stuff Lua
 - https://www.realmofracket.com/
 - https://beautifulracket.com/
 - https://www.scheme.com/tspl4/
+- https://www.lulu.com/content/paperback-book/let-over-lambda/2146309?page=1&pageSize=4
 
 ## Culture
 

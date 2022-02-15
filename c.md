@@ -19,3 +19,4 @@ I blogged about it once here:
 - a gemini client written for Plan 9 https://git.sr.ht/~ft/gemnine/tree/master/gemnine.h
 - another gemini client https://sr.ht/~trufas/microgem/
 - twtxt client: https://github.com/neauoire/twtxtc
+- kilo text editor: https://viewsourcecode.org/snaptoken/kilo/

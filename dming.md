@@ -64,6 +64,8 @@ resources for running a game
 
     - Hex math: https://www.redblobgames.com/grids/hexagons/
 
+    - Melan diagrams: https://thealexandrian.net/wordpress/45711/roleplaying-games/jaquaying-the-dungeon-addendum-how-to-use-a-melan-diagram
+
 - Encounter Building
 
     - 5x5 Prep: https://www.reddit.com/r/DnDBehindTheScreen/comments/c9e97l/fivebyfive_an_easy_to_use_prep_method/
