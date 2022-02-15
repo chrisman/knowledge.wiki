@@ -21,3 +21,4 @@ Delays: A delay in a balancing feedback loop makes a system likely to oscillate.
 ## Resources
 
 - https://ncase.me/loopy/
+- https://lethain.com/modeling-hiring-funnel-systems/
