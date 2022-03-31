@@ -15,7 +15,6 @@ neat open images and stuff:
 - https://www.artic.edu/collection?q=dream&is_public_domain=1
 - https://www.flickr.com/photos/britishlibrary
 - https://www.metmuseum.org/blogs/digital-underground/2017/open-access-at-the-met
-- https://www.oldbookillustrations.com/
 - https://www.rawpixel.com/category/53/public-domain
 - https://www.si.edu/openaccess/
 - https://artvee.com/
