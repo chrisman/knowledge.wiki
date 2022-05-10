@@ -1,5 +1,7 @@
 # Knowledge 🧠
 
+[test](test)
+
 > 💡 Document all the things
 
 ## About 🤔
