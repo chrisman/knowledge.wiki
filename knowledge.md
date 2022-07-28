@@ -1,6 +1,14 @@
 # knowledge
 
-## Acquiring Knowledge
+## Methodologies
+
+- getting things done?
+- zettelkasten
+- logseq
+  - https://logseq.com/
+  - https://youtu.be/SUOdfa3MucE
+
+## Acquiring/Consuming Knowledge
 
 1. First hand experience
 2. Second hand experience: Books, articles, etc
@@ -21,9 +29,11 @@
 
 ## Organizing knowledge
 
-I haven't made any series attempts yet to organize this knowledge base at all.
+I haven't made any serious attempts yet to organize this knowledge base at all.
 It's a flat heirarchy of documents that is searchable, and that satisfies my
 desires for the moment.
+
+Note: i think that a simple tag system might add a lot to the database such as context and searchability
 
 Here are some ways to organize, classify, represent knowledge.
 

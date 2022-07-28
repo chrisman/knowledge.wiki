@@ -13,3 +13,7 @@ Why not docker? Alternatives (podman) don't require root access.
 - Podman: https://developers.redhat.com/blog/2020/11/19/transitioning-from-docker-to-podman/
 - https://lobste.rs/s/sizjqf/migrating_from_docker_podman
 - Not Kubernetes: https://blogs.gnome.org/alexl/2021/10/12/quadlet-an-easier-way-to-run-system-containers/
+
+## other
+
+- https://lipanski.com/posts/smallest-docker-image-static-website

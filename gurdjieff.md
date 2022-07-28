@@ -1,7 +1,13 @@
+# Gurdjieff
+
+one time we read gurdjieff for disco book club
+
 ## Knowledge
 
 Knowledge is finite. Trying to teach the many dillutes the potency of the
-teaching. Trying to teach a few has greater effect.
+teaching. Trying to teach a few has greater effect. :knowledge:
+
+TODO: explain doorknob exercise
 
 ## 5ive Obligations
 

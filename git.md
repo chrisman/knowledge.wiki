@@ -124,3 +124,8 @@ See:
 A tiny CI system using the `post-recieve` git-hook
 
 => https://www.0chris.com/tiny-ci-system.html
+
+## Branching Strategies
+
+- https://benjamincongdon.me/blog/2021/12/07/Branchless-Git/
+- git flow: https://www.gitkraken.com/learn/git/git-flow

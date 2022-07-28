@@ -10,4 +10,4 @@
 ## Slack (Tool)
 
 - I used to use the [[irc|weechat]] bridge but now that doesn't work
-- TODO: try [this new bridge](https://github.com/adsr/irslackd) some time
+- TODO: try [this new bridge](https://github.com/adsr/irslackd) some time. NOTE: what you probably want is the bitlebee bridge?
