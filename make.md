@@ -5,14 +5,13 @@ GNU Make, Makefile, etc
 See: https://chrisman.github.io/3.html
 
 
-More:
+## Resources
 
 - http://nuclear.mutantstargoat.com/articles/make/#writing-install-uninstall-rules
 - https://makefiletutorial.com/
+- https://matt-rickard.com/the-unreasonable-effectiveness-of-makefiles
 
-
-
-Alternatives:
+## Not Make
 
 - just
 - ninja

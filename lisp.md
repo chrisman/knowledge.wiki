@@ -28,5 +28,6 @@ Fennel is a smol lisp that compiles to [[Lua]] and so is ideal for the stuff Lua
 
 ## Other
 
+- https://susam.net/blog/lisp-in-vim.html
 - https://www.grammarly.com/blog/engineering/running-lisp-in-production/
 - https://susam.net/blog/lisp-in-vim.html
