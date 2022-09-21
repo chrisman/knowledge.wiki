@@ -59,6 +59,7 @@ resources for running a game
         - https://watabou.itch.io/one-page-dungeon
 
         - https://donjon.bin.sh/d20/dungeon/
+        - https://davesmapper.com/
 
     - Card-tographic manual dungeon generation: https://koboldpress.com/howling-tower-cardtography/
 
