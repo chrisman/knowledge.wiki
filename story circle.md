@@ -3,21 +3,21 @@
 > dan harmon's structure for writing stories
 
 ```
-change > you >  need 
-  ^              v
-return          go   
-  ^              v
-search < find < take 
+8) change > 1) you >  2) need 
+     ^                    v
+7) return             3) go   
+     ^                    v
+6) take  <  5) find < 4) search 
 ```
 
-1. you
-2. need
-3. go
-4. take
-5. find
-6. search
-7. return
-8. change
+1. You (a character is in a zone of comfort)
+2. Need (but they want something)
+3. Go (they enter an unfamiliar situation)
+4. Search (adapt to it)
+5. Find (find what they wanted)
+6. Take (pay its price)
+7. Return (and go back to where they started)
+8. Change (now capable of change)
 
 
 ## channel 101 series

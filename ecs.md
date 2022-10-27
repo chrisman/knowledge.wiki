@@ -6,3 +6,4 @@
 - https://www.youtube.com/watch?v=dZ_X0r-49cw
 - https://www.youtube.com/watch?v=GhyV6_D2NEU 
 - https://austinmorlan.com/posts/entity_component_system/
+- https://en.wikipedia.org/wiki/Entity_component_system

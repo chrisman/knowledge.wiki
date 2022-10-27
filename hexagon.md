@@ -1,3 +1,4 @@
+- https://www.redblobgames.com/grids/hexagons/
 - https://www.omnicalculator.com/math/hexagon
 - https://generative-art-with-css.commons.host/
 - https://thealexandrian.net/wordpress/17320/roleplaying-games/hexcrawl-part-2-wilderness-travel

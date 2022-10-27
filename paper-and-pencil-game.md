@@ -1,0 +1,3 @@
+- https://tilde.town/~nihilazo/log/dotsandboxes.html
+- https://youtu.be/XKsTGdN-4_M
+- http://zenseeker.net/BoardGames/PaperPenGames.htm

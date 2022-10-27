@@ -19,6 +19,7 @@ Principles and Features of FP:
 - https://github.com/getify/Functional-Light-JS/
 - https://mostly-adequate.gitbooks.io/mostly-adequate-guide/content/
 - https://medium.com/javascript-scene/composing-software-the-book-f31c77fc3ddc
+- https://jrsinclair.com/articles/2022/javascript-function-composition-whats-the-big-deal/
 
 ## Set Theory and Category Theory
 

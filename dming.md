@@ -36,8 +36,6 @@ resources for running a game
 
     - urban exploration: https://www.unlawful.games/2021/05/d100-derelict-urban-location-generator.html
 
-    - fantasy map generator: https://azgaar.github.io/Fantasy-Map-Generator/
-
 - Characters
 
     - http://www.fastcharacter.com/
@@ -51,6 +49,8 @@ resources for running a game
 - Maps
 
     - Drawing a cool cross-hatched, hand-drawn looking map: https://probabletrain.itch.io/dungeon-scrawl
+
+    - similar: https://www.mipui.net/
 
     - Dungeon generators:
 
@@ -66,6 +66,18 @@ resources for running a game
     - Hex math: https://www.redblobgames.com/grids/hexagons/
 
     - Melan diagrams: https://thealexandrian.net/wordpress/45711/roleplaying-games/jaquaying-the-dungeon-addendum-how-to-use-a-melan-diagram
+
+    - world generators
+
+        - fantasy map generator: https://azgaar.github.io/Fantasy-Map-Generator/
+
+        - https://donjon.bin.sh/world/
+
+        - https://davidson16807.github.io/tectonics.js/
+
+        - https://inkarnate.com/
+
+        - all kinds of other stuff: https://watabou.itch.io/
 
 - Encounter Building
 
@@ -88,6 +100,11 @@ resources for running a game
         - https://www.giffyglyph.com/monstermaker/rules/paragon_actions.html
 
         - https://theangrygm.com/return-of-the-son-of-the-dd-boss-fight-now-in-5e/
+
+    - Sean's Tools -- Overdraw 50% and Allocate
+        - WTAF?! -- a tarot spread. WHAT is the situation. ACTUAL = what ir really going on. FUCK = what is fucking with things. QUESTION what assumption should I question. BANG = what should I do
+        - SPEAR for adventure -- Site, Person, Entity (threat), Action (of entitiy), Repercusion -- https://sean-f-smith.medium.com/with-this-tool-youll-never-run-out-of-ideas-15d19ab72dfb
+        - GRAPES for setting -- GRAPES stands for Geography, Religion, Achievements, Politics, Economics, Socialising
 
 - Handouts
 
