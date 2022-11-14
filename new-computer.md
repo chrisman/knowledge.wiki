@@ -14,6 +14,7 @@
 2. Wiped and set up same macbook pro April 2020: pretty much the same process. very minor changes.
 3. New work computer December 2020
 4. New work computer January 2021
+5. New work computer November 2022
 
 ## Journal
 
@@ -33,10 +34,7 @@ I just got a new computer! This is what I did!
 5. Packages
 
     - clone [chrisman/dotfiles](https://github.com/chrisman/dotfiles)
-    - run `install_brew.sh && install_brews.sh`
-    - run `dotfiles.sh` to symlink configs
-    - run `install_omz.sh`, and `install_plug.sh`
-    - start nvim and `:PlugInstall`
+    - run `install.sh`
 
 6. Passwords:
 

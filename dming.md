@@ -81,6 +81,8 @@ resources for running a game
 
 - Encounter Building
 
+    - encounter checklist: https://www.prismaticwasteland.com/blog/encounter-checklist
+
     - 5x5 Prep: https://www.reddit.com/r/DnDBehindTheScreen/comments/c9e97l/fivebyfive_an_easy_to_use_prep_method/
 
     - 5 Rooms Dungeon
