@@ -16,3 +16,4 @@ https://christine.website/blog/sqlite-json-munge-2022-01-04
 other stuff
 
 - https://litestream.io/getting-started/
+- https://antonz.org/sqlite-is-not-a-toy-database/

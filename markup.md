@@ -1,6 +1,7 @@
 # markup
 
 different markup syntax and stuff
+configuration language also fits here
 
 - https://treenotation.org/index.html
 - https://kdl.dev/
@@ -9,6 +10,7 @@ different markup syntax and stuff
 - https://toml.io/en/
 - https://jsonlines.org/examples/
 - https://jsonnet.org/
+- https://dhall-lang.org/
 
 and also yaml and json and even xml but i'm not going to bother to talk about those here
 

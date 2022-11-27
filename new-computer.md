@@ -30,17 +30,19 @@ I just got a new computer! This is what I did!
 
     - font-size: 16pt; # not 20 any more 🤓
     - use Option as Meta key (whyyy is this not the default)
+    - https://github.com/lysyi3m/macos-terminal-themes
+    - patched comic mono in dotfiles repo
 
-5. Packages
+4. Packages
 
     - clone [chrisman/dotfiles](https://github.com/chrisman/dotfiles)
     - run `install.sh`
 
-6. Passwords:
+5. Passwords:
 
     - download keyfile
     - setup browser plugin
 
-7. Keys: get keys from backup and load em up into keepassxc
+6. Keys: get keys from backup and load em up into keepassxc
 
-8. Firefox plugins: KeepassXC-Browser, UBlock Origin, Vimium C
+7. Firefox plugins: KeepassXC-Browser, UBlock Origin, Vimium C
