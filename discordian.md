@@ -13,3 +13,5 @@
 - https://revengerists.fandom.com/wiki/The_Revengerists_Consortium_of_Stuff_Wiki
 - http://historiadiscordia.com/
 - https://fractalcult.tumblr.com/
+- https://dkmu.org/texts.html
+- https://fuckup.solutions/index3.html
