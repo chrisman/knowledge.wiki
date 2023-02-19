@@ -129,3 +129,8 @@ A tiny CI system using the `post-recieve` git-hook
 
 - https://benjamincongdon.me/blog/2021/12/07/Branchless-Git/
 - git flow: https://www.gitkraken.com/learn/git/git-flow
+- git worktree: https://scribe.rip/ngconf/git-worktrees-in-use-f4e516512feb
+
+## Notes
+
+- https://tylercipriani.com/blog/2022/11/19/git-notes-gits-coolest-most-unloved-feature/

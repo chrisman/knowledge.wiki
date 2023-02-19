@@ -6,6 +6,8 @@ a small, highly embeddable scripting language used for configs, making video gam
 
 - `1` indexed arrays :(
 
+- one data structure = tables
+
 - metatables
 
 - *extremely* embeddable: you can embed lua inside lua to create a sandbox or a repl. src: https://github.com/bakpakin/Fennel/blob/4510d04d33f0bf85ce5755455df817e8054eabd1/fennel.lua#L2753
@@ -20,6 +22,8 @@ a small, highly embeddable scripting language used for configs, making video gam
 
     - https://notabug.org/selfsame/aaa
 
+- playdate (physical console): https://play.date
+
 ## Languages that compile to lua
 
 - [[fennel]]
@@ -28,6 +32,7 @@ a small, highly embeddable scripting language used for configs, making video gam
 
 - http://www.jonathanfischer.net/lua-coroutines/
 - https://github.com/andreyorst/fennel-async/blob/main/async.fnl
+- https://eliasdaler.github.io/how-to-implement-action-sequences-and-cutscenes/#coroutines-basics
 
 ## Resources
 
