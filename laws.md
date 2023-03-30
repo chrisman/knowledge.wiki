@@ -3,6 +3,7 @@
 there are lots of laws, razors, and adages out there in the world.
 here are a few.
 
+
 1. [Murphy's Law](#murphy's-law)
 2. [Hanlon's Razor](#hanlon's-razor)
 3. [Conway's Law](#conway's-law)
@@ -10,6 +11,7 @@ here are a few.
 5. [Godwin's Law](#godwin's-law)
 6. [Poe's Law](#poe's-law)
 7. [Pareto Principle](#pareto-principle)
+8. [Greenspun's 10th law](#greenspun's-10th-law)
 
 ## Murphy's Law
 
@@ -37,3 +39,7 @@ Any parody of extreme views can be mistaken by some readers for a sincere expres
 ## Pareto Principle
 
 Roughly 80% of consequences come from 20% of causes
+
+## Greenspun's 10th law
+
+Any sufficiently complicated C or Fortran program contains an ad hoc, informally-specified, bug-ridden, slow implementation of half of Common Lisp

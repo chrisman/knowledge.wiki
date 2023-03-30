@@ -12,7 +12,8 @@ I blogged about it once here:
 - http://www.buildyourownlisp.com/
 - https://viewsourcecode.org/snaptoken/kilo/index.html
 - https://www.finseth.com/craft/
-- Beej's Guide To Networking: https://beej.us/guide/bgnet/html/
+- Beej's Guide To Networking: https://beej.us/guide/bgnet/html/split/
+- Beej's Guide to C Programming: https://beej.us/guide/bgc/html/split/index.html
 
 ## Examples
 
@@ -21,3 +22,4 @@ I blogged about it once here:
 - another gemini client https://sr.ht/~trufas/microgem/
 - twtxt client: https://github.com/neauoire/twtxtc
 - kilo text editor: https://viewsourcecode.org/snaptoken/kilo/
+- an irc client: https://github.com/insom/femtoirc/blob/main/f.c

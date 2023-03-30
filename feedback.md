@@ -10,7 +10,7 @@
 ## What is not feedback
 
 - If it isn't observable, you can't give feedback on it.
-- If it is observable, but it has no impact, you can't give feedback on it.
+- If it is observable but it has no impact, you can't give feedback on it.
 
 ## When
 
