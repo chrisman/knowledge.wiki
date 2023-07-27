@@ -19,6 +19,8 @@ RESTful APIs must be Hypertext Driven. This is the concept of Hypermedia As The 
 
 https://htmx.org/essays/how-did-rest-come-to-mean-the-opposite-of-rest/
 
+https://hypermedia.systems/book/contents/
+
 Most modern JSON API responses are not RESTful but instead resemble Remote Procedure Calls (RPC)
 
 ## What is not REST?

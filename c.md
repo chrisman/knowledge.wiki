@@ -23,3 +23,4 @@ I blogged about it once here:
 - twtxt client: https://github.com/neauoire/twtxtc
 - kilo text editor: https://viewsourcecode.org/snaptoken/kilo/
 - an irc client: https://github.com/insom/femtoirc/blob/main/f.c
+- sqlite from scratch: https://cstack.github.io/db_tutorial/
