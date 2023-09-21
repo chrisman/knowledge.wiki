@@ -16,6 +16,7 @@ here are a few.
 11. [Sturgeon's Law](#sturgeon's-law)
 12. [Chesterton's Law](#chesterton's-law)
 13. [Cunningham's Law](#cunningham's-law)
+14. [Postel's Law](#postel's-law)
 
 ## Murphy's Law
 
@@ -69,3 +70,7 @@ Never tear down a fence gate until you know what it is for.
 The best way to get the right answer on the internet is not to ask a question; it's to post the wrong answer
 
 Also, from the French: preach the falsehood to know the truth
+
+## Postel's Law
+
+Be conservative in what you send, be liberal in what you accept.

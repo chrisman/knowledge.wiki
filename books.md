@@ -60,13 +60,21 @@ to AirDrop.
 
 ### Converting PDF to epub
 
+You will need:
+
+- sigil
+- tesseract ocr
+- imagemagick
+- a text editor
+
 I found a high quality PDF scan of a book (_Yoga Nidra_) on Gutenberg. Using
 the process below, I reduced the file size from +80mb to ~3mb, making
 transferring it to a kindle more possible.
 
 1. Find some way to export the pages of the PDF to images. One way to do this
    is to use Calibre to convert the PDF to an epub. This will save each page as
-   a jpeg in the resulting .epub.
+   a jpeg in the resulting .epub. **Update:** try imagemagick instead:
+   `convert book.pdf pages.png`
 2. Convert the images to large `.tiff`s for ocr-ing: `for img in *.jpg; do
    convert ${img} -resize 400% -type Grayscale tiff/${img%.jpg}.tif; done`
    (requires imagemagick)

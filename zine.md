@@ -8,7 +8,6 @@ neat open images and stuff:
 
 - https://comicbookplus.com/
 - https://commons.wikimedia.org/wiki/Main_Page
-- https://freevintageimages.co.uk/
 - https://mixkit.co/free-stock-art/
 - https://publicdomainreview.org/
 - https://search.creativecommons.org/
