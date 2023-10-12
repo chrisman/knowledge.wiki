@@ -1,5 +1,10 @@
 # groff
 
+> uh oh dozens you're writing more groff bullshit last night on how to do a zine layout in groff in the finished version!
+> 
+> -pinhook
+
+
 groff is a (mostly) linebased markup for typesetting and layout similar to LaTeX but much more lightweight.
 
 it used to be used to create man pages, but `mandoc` is better at that now

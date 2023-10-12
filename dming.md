@@ -48,6 +48,8 @@ resources for running a game
 
 - Maps
 
+    - https://hexgridgenerator.github.io/
+
     - Drawing a cool cross-hatched, hand-drawn looking map: https://probabletrain.itch.io/dungeon-scrawl
 
     - similar: https://www.mipui.net/

@@ -93,3 +93,7 @@ make some weird lo-res images:
 ```bash
 convert img.png +dither -remap netscape: convert_img.png
 ```
+
+## expansion and substituion
+
+http://mywiki.wooledge.org/BashFAQ/073

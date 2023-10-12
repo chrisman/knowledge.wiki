@@ -7,3 +7,4 @@
 - https://flak.tedunangst.com/post/ActivityPub-as-it-has-been-understood
 - https://macwright.com/2022/12/09/activitypub.html
 - https://www.justingarrison.com/blog/2022-12-06-mastodon-files-instance/
+- https://hackernoon.com/a-brief-introduction-of-activitypub-the-future-of-social-networks

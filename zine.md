@@ -30,3 +30,7 @@ Layout and design:
 - https://www.technicalgrimoire.com/david/2019/08/jalopyresources
 - https://www.theexplorersco.com/home/2019/7/20/exploring-layout
 - https://www.technicalgrimoire.com/david/2019/11/jalopyzine
+
+Fonts!
+
+- https://uncut.wtf/

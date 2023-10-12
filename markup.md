@@ -1,18 +1,28 @@
 # markup
 
-different markup syntax and stuff
-configuration language also fits here
+## config
+
+data and configuration languages:
 
 - https://treenotation.org/index.html
-- https://kdl.dev/
+- https://kdl.dev/ -- The queer document language. By queers, for queers, seeping queerness from every crack.[1]
 - https://sdlang.org/
 - https://www.gnu.org/software/recutils/
 - https://toml.io/en/
 - https://jsonlines.org/examples/
 - https://jsonnet.org/
 - https://dhall-lang.org/
+- https://nestedtext.org/en/latest/
+- https://boston.conman.org/2023/09/29.1
+
+[1]: https://toot.cat/@zkat/111218906189560310
 
 and also yaml and json and even xml but i'm not going to bother to talk about those here
 
 discussion:
 - https://github.com/oilshell/oil/wiki/Survey-of-Config-Languages
+
+## layout and typesetting
+
+- [groff](groff)
+- typst

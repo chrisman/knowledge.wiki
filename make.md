@@ -2,6 +2,8 @@
 
 GNU Make, Makefile, etc
 
+a [build tool](build tool)
+
 See: https://chrisman.github.io/3.html
 
 
