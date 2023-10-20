@@ -17,6 +17,7 @@ here are a few.
 12. [Chesterton's Law](#chesterton's-law)
 13. [Cunningham's Law](#cunningham's-law)
 14. [Postel's Law](#postel's-law)
+15. [Zawinski's Law](#zawinski's-law)
 
 ## Murphy's Law
 
@@ -74,3 +75,8 @@ Also, from the French: preach the falsehood to know the truth
 ## Postel's Law
 
 Be conservative in what you send, be liberal in what you accept.
+
+## Zawinski's Law
+
+Every program attempts to expand until it can read mail.
+Those programs which cannot so expand are replaced by ones which can.

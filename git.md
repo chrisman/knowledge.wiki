@@ -131,6 +131,10 @@ A tiny CI system using the `post-recieve` git-hook
 - git flow: https://www.gitkraken.com/learn/git/git-flow
 - git worktree: https://scribe.rip/ngconf/git-worktrees-in-use-f4e516512feb
 
+## Multiple Identities
+
+- https://garrit.xyz/posts/2023-10-13-organizing-multiple-git-identities
+
 ## Notes
 
 - https://tylercipriani.com/blog/2022/11/19/git-notes-gits-coolest-most-unloved-feature/
