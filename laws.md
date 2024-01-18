@@ -18,6 +18,7 @@ here are a few.
 13. [Cunningham's Law](#cunningham's-law)
 14. [Postel's Law](#postel's-law)
 15. [Zawinski's Law](#zawinski's-law)
+16. [Stein's Law](#stein's-law)
 
 ## Murphy's Law
 
@@ -79,4 +80,9 @@ Be conservative in what you send, be liberal in what you accept.
 ## Zawinski's Law
 
 Every program attempts to expand until it can read mail.
+
 Those programs which cannot so expand are replaced by ones which can.
+
+## Stein's Law
+
+If something cannot go on forever, it will stop.

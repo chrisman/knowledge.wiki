@@ -10,7 +10,9 @@ delegate those in a [task runner](task runner)
 general
 
 - [make](make)
-- ninja: https://jvns.ca/blog/2020/10/26/ninja--a-simple-way-to-do-builds/
+- ninja:
+    - https://jvns.ca/blog/2020/10/26/ninja--a-simple-way-to-do-builds/
+    - https://bernsteinbear.com//blog/ninja-is-enough/
 - redo: https://github.com/apenwarr/redo
 - tup: https://gittup.org/tup/
 - (roll your own): https://git.sr.ht/~akkartik/basic-build
