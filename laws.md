@@ -1,4 +1,4 @@
-# laws
+# LAWS
 
 there are lots of laws, razors, and adages out there in the world.
 here are a few.
@@ -19,6 +19,8 @@ here are a few.
 14. [Postel's Law](#postel's-law)
 15. [Zawinski's Law](#zawinski's-law)
 16. [Stein's Law](#stein's-law)
+17. [Brandolini's Law](#brandolini's-law)
+18. [Betteridge's Law](#betteridge's-law)
 
 ## Murphy's Law
 
@@ -86,3 +88,13 @@ Those programs which cannot so expand are replaced by ones which can.
 ## Stein's Law
 
 If something cannot go on forever, it will stop.
+
+## Brandolini's Law
+
+The amount of energy needed to refute bullshit is an order of magnitude bigger than that needed to produce it.
+
+also known as the bullshit asymmetry principle
+
+## Betteridge's Law
+
+Any headline that ends in a question mark can be answered by the word no.

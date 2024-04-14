@@ -59,6 +59,13 @@ tmux send-keys -t 1 '(load "wumpus.cl")' c-m
 
 src: https://minimul.com/increased-developer-productivity-with-tmux-part-5.html
 
+## Breaking panes
+
+```
+bind-key ! break-pane -d -n coolname
+bind-key @ join-pane -s $.0
+```
+
 ## Resources
 
 - shortcuts and cheatsheet: https://gist.github.com/MohamedAlaa/2961058
