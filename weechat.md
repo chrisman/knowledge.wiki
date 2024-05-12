@@ -51,6 +51,15 @@ to get a little screen real estate back by hiding the buffer and nick lists.
 
 - `/bar show|hide nicklist`
 
+- a-z: hide other buffer (highmon) 
+
+## Ignore
+
+Sometimes people say sick shit you don't wanna hear
+and you gotta block they ass.
+
+`/ignore add <nick>`
+
 ## SASL
 
 - https://freenode.net/kb/answer/weechat
