@@ -14,6 +14,8 @@ data and configuration languages:
 - https://dhall-lang.org/
 - https://nestedtext.org/en/latest/
 - https://boston.conman.org/2023/09/29.1
+- https://git.acdw.net/fff/
+- https://codeberg.org/mio/nim-gemconf
 
 [1]: https://toot.cat/@zkat/111218906189560310
 

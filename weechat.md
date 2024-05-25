@@ -1,5 +1,11 @@
 # Weechat
 
+```
+16:13 <ninenine> awesome, thanks!  This weechat is like a many sided puzzle.
+16:13 <@vilmibm> ninenine: indeed it is
+16:13 <@vilmibm> a true lament configuration of online socializing
+```
+
 weechat is an <abbr title="internet relay chat">irc</abbr> client.
 
 irc is like slack for your terminal.
