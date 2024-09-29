@@ -28,6 +28,8 @@ discussion:
 
 - [groff](groff)
 - typst
+- https://sr.ht/~nytpu/gemroff/
+- https://sile-typesetter.org/what-is-sile/
 
 ## markdown
 

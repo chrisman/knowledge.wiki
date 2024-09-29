@@ -20,7 +20,7 @@ irc is like slack for your terminal.
 
 ## Channels
 
-`/list` - list all channels on a server
+`/list` - list all channels on a server. this is often too much to read!
 
 `/join <channel name>` - join channel
 
@@ -38,6 +38,18 @@ irc is like slack for your terminal.
 
 `Alt-l` - toggle bare display (good for copy/pasting)
 
+`Ctrl-Alt-<` - (That's `Ctrl-Alt-Shift-,`) jump backwards through buffer history
+
+`Ctrl-Alt->` - (That's `Ctrl-Alt-Shift-.`) jump forwards through buffer history
+
+`Alt-p` - Go to previous highlight
+
+`Ctrl-r` - search backwards
+
+## Windows
+
+`/window scroll bottom` - sometimes a search or a `Alt-p` will launch you too far back in time
+
 ## DMs
 
 `query <name> <msg>` - open a buffer and send a <msg> to <name>
@@ -51,17 +63,18 @@ you can send a file to somebody.
 ## Bars
 
 I use a laptop with a tiny little screen and sometimes it is useful and helpful
-to get a little screen real estate back by hiding the buffer and nick lists.
+to get some real estate back by hiding the buffer and nick lists.
 
-- `/bar show|hide buflist`
+- `/bar show|hide|toggle buflist`
 
-- `/bar show|hide nicklist`
+- `/bar show|hide|toggle nicklist`
 
 - a-z: hide other buffer (highmon) 
 
 ## Ignore
 
-Sometimes people say sick shit you don't wanna hear
+Sometimes people say sick shit
+and you don't wanna hear it
 and you gotta block they ass.
 
 `/ignore add <nick>`
