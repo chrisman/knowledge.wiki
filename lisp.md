@@ -43,3 +43,7 @@ Fennel is a smol lisp that compiles to [[Lua]] and so is ideal for the stuff Lua
 - https://susam.net/blog/lisp-in-vim.html
 - https://www.grammarly.com/blog/engineering/running-lisp-in-production/
 - https://maryrosecook.com/blog/post/little-lisp-interpreter
+- http://random-state.net/files/nikodemus-cl-faq.html
+- https://www.grammarly.com/blog/engineering/running-lisp-in-production/
+- https://mikelevins.github.io/posts/2020-12-18-repl-driven/
+- https://ccl.clozure.com/docs/ccl.html

@@ -1,6 +1,6 @@
 # Chess
 
-> At the end of the game the kind and the pawn go into the same box
+> At the end of the game the king and the pawn go into the same box
 
 I think I want to start studying chess this coming year.
 

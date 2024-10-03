@@ -21,6 +21,12 @@ it's forth!
 - https://txt.eli.li/pb/guava/crazy-ed.html
 - https://felix.plesoianu.ro/languages/forth/ripen/index.html
 - https://git.sr.ht/~eli_oat/guava
+- https://www.ultratechnology.com/method.htm
+
+    > The inventor of Forth, Charles Moore, says that his language was designed
+    > to "avoid" the "unsolveable" problems in computer science. He says that
+    > the "real" problem is the problem that you want to solve.  Adding
+    > unsolvable problems to the real problem is really your problem.
 
 ## Combinators
 

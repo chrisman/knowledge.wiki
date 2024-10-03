@@ -13,15 +13,16 @@ here are a few.
  8. [Greenspun's 10th law](#greenspun's-10th-law)
  9. [Hanlon's Razor](#hanlon's-razor)
 10. [Hyrum's Law](#hyrum's-law)
-11. [Moore's Law](#moore's-law)
-12. [Murphy's Law](#murphy's-law)
-13. [Pareto Principle](#pareto-principle)
-14. [Peter Principal](#peter-principal)
-15. [Poe's Law](#poe's-law)
-16. [Postel's Law](#postel's-law)
-17. [Stein's Law](#stein's-law)
-18. [Sturgeon's Law](#sturgeon's-law)
-19. [Zawinski's Law](#zawinski's-law)
+11. [Lindy's Law](#lindy's-law)
+12. [Moore's Law](#moore's-law)
+13. [Murphy's Law](#murphy's-law)
+14. [Pareto Principle](#pareto-principle)
+15. [Peter Principal](#peter-principal)
+16. [Poe's Law](#poe's-law)
+17. [Postel's Law](#postel's-law)
+18. [Stein's Law](#stein's-law)
+19. [Sturgeon's Law](#sturgeon's-law)
+20. [Zawinski's Law](#zawinski's-law)
 
 ## Betteridge's Law
 
@@ -62,6 +63,10 @@ Never attribute to malice that which is adequately explained by stupidity.
 ## Hyrum's Law
 
 With a sufficient number of users of an API, it does not matter what you promise in the contract: all observable behaviors of your system will be depended on by somebody.
+
+## Lindy's Law
+
+The future life expectancy of some non-perishable things, like a technology or an idea, is proportional to their current age.
 
 ## Moore's Law
 

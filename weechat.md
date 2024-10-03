@@ -66,10 +66,29 @@ I use a laptop with a tiny little screen and sometimes it is useful and helpful
 to get some real estate back by hiding the buffer and nick lists.
 
 - `/bar show|hide|toggle buflist`
-
 - `/bar show|hide|toggle nicklist`
 
-- a-z: hide other buffer (highmon) 
+You can even hide the status bar if you want to:
+
+- `/bar toggle status`
+- `Alt-z`: hide other buffers
+
+This isn't a bar but a "look" I guess, but sometimes on teeny tiny screens,
+I want to shrink the timestamp/nick bar as much as possible:
+
+```
+/set weechat.look.prefix_align none
+/set weechat.look.align_end_of_lines time
+```
+
+To re-enable, the defaults are:
+
+```
+/set weechat.look.prefix_align right
+/set weechat.look.align_end_of_lines message
+```
+
+Of course, you can always just use `Alt-l`
 
 ## Ignore
 

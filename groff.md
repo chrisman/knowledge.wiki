@@ -5,7 +5,7 @@
 > -pinhook
 
 
-groff is a (mostly) linebased markup for typesetting and layout similar to LaTeX but much more lightweight.
+groff is a (mostly) linebased [markup](markup) for typesetting and layout similar to LaTeX but much more lightweight.
 
 it used to be used to create man pages, but `mandoc` is better at that now
 

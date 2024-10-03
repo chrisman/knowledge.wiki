@@ -138,3 +138,28 @@ A tiny CI system using the `post-recieve` git-hook
 ## Notes
 
 - https://tylercipriani.com/blog/2022/11/19/git-notes-gits-coolest-most-unloved-feature/
+
+## Stacked Diffs Versus Pull Requests
+
+> The basic idea of stacked diffs is that you have a local checkout of the
+> repository which you can mangle to your heart’s content. The only thing that
+> the world needs to care about is what you want to push out for review. This
+> means you decide what view of your local checkout the reviewers see. You
+> present something that can be ‘landed’ on top of master.
+
+https://jg.gg/2018/09/29/stacked-diffs-versus-pull-requests/
+
+## Patch-Request Workflow
+
+An alternative to the ubiquitous githubesque pull request,
+and also to the `git send-email`
+methods of git collaboration.
+
+https://pr.pico.sh/
+
+## Alternatives
+
+- fossil!
+- jujutsu is a git compatible vcs:
+    - https://v5.chriskrycho.com/essays/jj-init/
+    - https://ofcr.se/jujutsu-merge-workflow

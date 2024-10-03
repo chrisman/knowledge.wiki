@@ -126,6 +126,8 @@ But then it stopped working: all the audio started sounding tinny and staticy wh
 
 So now I use [bookplayer](https://apps.apple.com/us/app/bookplayer/id1138219998). It supports even easier transfers via AirDrop.
 
+Update 2024: back to MP3 Audiobook Player
+
 Remaining challenges:
 
 1. how to bookmark, extract content for notes.
@@ -185,4 +187,4 @@ This is something I don't really keep up with, but I'm curious about which books
     * [ ] Listen Liberal
     * [ ] How Democracies Die
 * [x] Providence, Alan Moore
-    * [ ] The King in Yellow
+    * [x] The King in Yellow
