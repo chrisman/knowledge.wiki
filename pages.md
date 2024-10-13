@@ -1,6 +1,6 @@
 # pages
 
-<!-- :VimwikiGenerateLinks //-->
+<!-- :VimwikiGenerateLinks -->
 
 - [ActivityPub](ActivityPub)
 - [Knowledge 🧠](Home)
@@ -51,6 +51,7 @@
 - [digital tokens](design-tokens)
 - [dialectical behavior therapy](dialectical behavior therapy)
 - [dictation](dictation)
+- [digital garden](digital-garden)
 - [Digital Spaces](digital-spaces)
 - [discordianism](discordian)
 - [Dithering](dithering)
@@ -120,7 +121,9 @@
 - [matrix-math](matrix-math)
 - [meditation](meditation)
 - [mentoring](mentoring)
+- [monthly challenges](monthly challenges)
 - [MUD](mud)
+- [mutt](mutt)
 - [netcat](netcat)
 - [new computer](new-computer)
 - [New Project Template](new-project-template)
