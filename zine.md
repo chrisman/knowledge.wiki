@@ -34,3 +34,15 @@ Layout and design:
 Fonts!
 
 - https://uncut.wtf/
+
+Printing booklets: that's called *imposition*
+
+- https://bookletfree.com/
+- https://www.bookletcreator.com/how-it-works/
+- https://multivalent.sourceforge.net/Tools/pdf/Impose.html
+- https://manpages.ubuntu.com/manpages/bionic/man1/bookletimposer.1.html
+- https://wiki.scribus.net/canvas/Imposition
+- https://printninja.com/printing-resource-center/printing-academy/pre-press-production/imposition-pagination/
+- https://en.wikipedia.org/wiki/Imposition
+
+

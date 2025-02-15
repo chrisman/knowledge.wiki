@@ -134,6 +134,24 @@ A tiny CI system using the `post-recieve` git-hook
 ## Multiple Identities
 
 - https://garrit.xyz/posts/2023-10-13-organizing-multiple-git-identities
+- How I configure my Git identities: https://www.benji.dog/articles/git-config/
+
+## Submodules
+
+Submodules are handy for including git repos
+inside your git repo.
+Why would you do this?
+To include 3rd part content.
+Or,
+perhaps,
+to have a git repo of nothing but markdown
+that can be included in another repo
+that compiles it into a website:
+it is much more simple
+to pull down and edit a bunch of plain text files
+instead of a whole web application.
+
+- https://www.cyberdemon.org/2024/03/20/submodules.html
 
 ## Notes
 

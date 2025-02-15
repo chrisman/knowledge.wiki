@@ -80,6 +80,12 @@ Anything that can go wrong will go wrong. (And at the worst possible time.)
 
 Roughly 80% of consequences come from 20% of causes
 
+## Parkinson's law
+
+Work expands so as to fill the time available for its completion.
+
+Stock-Sanford corollary: If you wait until the last minute, it only takes a minute to do.
+
 ## Peter Principal
 
 People in a hierarchy tend to rise to a level of respective incompetence
