@@ -1,6 +1,6 @@
 # dialectical behavior therapy
 
-:dbt: :therapy:
+:dbt:therapy:
 
 > to balance and compare two things that appear very different or even contradictory
 

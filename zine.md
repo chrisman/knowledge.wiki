@@ -20,6 +20,7 @@ neat open images and stuff:
 - https://docs.google.com/document/d/1Zj0ZyVCnUOXCsD2zwzwO-lGfHJRLzmIqpHVvLn_3DiM/edit
 - https://www.oldbookillustrations.com/
 - https://www.flickr.com/groups/14728283@N25/
+- https://hrc.contentdm.oclc.org/digital/collection/p15878coll84/search
 
 more: http://rpgideas.com/index.php/2020/01/15/zine-quest-ii-resources/
 

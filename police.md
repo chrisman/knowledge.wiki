@@ -38,7 +38,7 @@ A more extreme measure of reforming the police.
 
 Planned to happen in Minneapolis.
 
-Exmaples due to corruption:
+Examples due to corruption:
 
 - 2001 Northern Ireland Royal Ulster Constabulary was abolished. All employees were invited to apply to a new police force.
 

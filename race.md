@@ -1,3 +1,5 @@
+# Race
+
 - Racism: (One definition of) racism refers to a system of laws and processes
   that grow out of racial prejudice and discrimination. By this definition,
   white people cannot be racist because while they can experience prejudice and
@@ -29,15 +31,23 @@
 
 ## Racism and Oppressive Language in Software Development
 
-There is a lot of metaphor embedded in software development [1]. One of those metaphors is white supremacy (blacklist vs. whitelist) and slavery (master / slave relationships).
+There is a lot of metaphor embedded in software development [1]. One of those
+metaphors is white supremacy (blacklist vs. whitelist) and slavery (master /
+slave relationships).
 
-In a memo titled "Terminology, Power and Oppressive Language" [2] The ietf recommends replacing "blacklist / whitelist" with "block  list / allow list". This is anti-racist, and also has the additional benefit of saying what it actually is. 
+In a memo titled "Terminology, Power and Oppressive Language" [2] The ietf
+recommends replacing "blacklist / whitelist" with "block  list / allow list".
+This is anti-racist, and also has the additional benefit of saying what it
+actually is. 
 
-They also recommend replacing references to "master / slave" with "primary / secondary."
+They also recommend replacing references to "master / slave" with "primary /
+secondary."
 
-Git by default initializes with a "master" branch. The reference to HEAD is hardcoded to "refs/heads/master" [3].
+Git by default initializes with a "master" branch. The reference to HEAD is
+hardcoded to "refs/heads/master" [3].
 
-Luckily you can use a git template directory to change this behavior: https://github.com/chrisman/kill-your-masters
+Luckily you can use a git template directory to change this behavior:
+https://github.com/chrisman/kill-your-masters
 
 They also 
 

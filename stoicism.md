@@ -1,6 +1,15 @@
 # stoicism
 
+:philosophy:
+
 How to live a life worth living
+
+## Virtues
+
+- Justice
+- Courage
+- Wisdom
+- Temperance
 
 ## Pillars Precepts and Practices
 
@@ -19,6 +28,7 @@ How to live a life worth living
 - contemplation of impermanence
 - what is man? a rational beast that must die
 - momento mori: remember you're going to die, so you don't forget to live
+- amore fati: love your fate
 - live with gratitude
 - live in the present moment
 - act for the common good

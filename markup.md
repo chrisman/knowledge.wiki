@@ -5,6 +5,18 @@
 data and configuration languages:
 
 - https://kdl.dev/ -- The queer document language. By queers, for queers, seeping queerness from every crack.[1]
+```asciidoc
+== Chandler Joey "CJ" Ross ==
+**transcended form**: CAPTAIN PHANTOM!
+**playbook**: The Enigma
+**age**: 11
+**connections**:
+- Jose Gutirrez: sensai
+- Esther from Bridge Club: grandmother
+- Cary Mellan Evander Lyall: hero and mentor
+- Drs. David and Marta Ross: parents
+**background**: Parents were huge Friends fans; CJ has never seen it on principle. Sensitive child, bullied at school, parents enrolled him in Fighting Class to toughen him up. Rich fantasy life involving his heroic alter ego CAPTAIN PHANTOM!
+```
 - https://sdlang.org/
 - https://www.gnu.org/software/recutils/
 - https://toml.io/en/

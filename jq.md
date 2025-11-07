@@ -6,6 +6,10 @@
 
 jq 'map(.Notes |= gsub("\n"; "\n\n"))
 
+## Assigning values
+
+jq '.date as $date | .exercise[] | .name as $name | .set[] * { date: $date, name: $name }'
+
 ## Resources
 
 - https://stedolan.github.io/jq/tutorial/

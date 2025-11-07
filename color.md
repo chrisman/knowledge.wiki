@@ -14,6 +14,7 @@ surprisingly complicated
 - https://www.color-hex.com/color-palettes/
 - https://www.colourlovers.com/
 - https://coolors.co/ -- also features creating palettes from uploaded images
+- https://www.tumblr.com/beyoncepalettes
 
 ## Articles
 
@@ -23,6 +24,7 @@ surprisingly complicated
 ## Contrast and accessibility
 
 - https://color.adobe.com/create/color-contrast-analyzer
+- https://botsin.space/@randomColorContrasts
 
 ## Cultural
 

@@ -11,9 +11,9 @@ https://dice.camp/@LeviKornelsen/110792582614238702
 
 1. Headline
 
-    Write “This Book Shows You How To __________”, then
+    Write "This Book Shows You How To (Blank)", then
     cross off everything except what you wrote in the blank.
-    Or “In this game, you will _______”, and cross off.
+    Or "In this game, you will (Blank)", and cross off.
     Or announce something about the game as news!
     The goal here is to get attention.
 
@@ -46,7 +46,7 @@ https://dice.camp/@LeviKornelsen/110792582614238702
     - Solve a problem at the table
     - 
     Try this format: [Game feature] so you can [Benefit].
-    “Easy situation-builders so you can get prepped quickly”
+    "Easy situation-builders so you can get prepped quickly"
     Then condense and rewrite the most successful of these
     into a new list. Those are your bullets.
     There are two goals in this section: To prove that you have
@@ -65,7 +65,7 @@ https://dice.camp/@LeviKornelsen/110792582614238702
     - Speak directly and use plain language?
     - Use short sentences, and less of them?
     - Use active voice?
-    - Talk directly to the reader, use the word “you”?
+    - Talk directly to the reader, use the word "you"?
     - Sell the experience not the thing itself?
     - Actually ask them to buy the thing?
 

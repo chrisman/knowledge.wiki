@@ -7,9 +7,25 @@ Benefits include:
 1. A reasonable config file.
 2. Reasonable splits
 
+Cons include:
+
+1. guarunteed breaking changes and absolute carnage on every release
+
+## Contents
+
+1. [Config](#config)
+2. [Saving pane contents](#saving-pane-contents)
+3. [Copying/Pasting](#copying/pasting)
+4. [Redrawing](#redrawing)
+5. [Send Keys](#send-keys)
+6. [Breaking panes](#breaking-panes)
+7. [Resources](#resources)
+
+## Config
+
 See my [tmux.conf][conf] for annotated configs
 
-[conf]:https://github.com/chrisman/dotfiles/blob/master/tmux.conf
+[conf]: https://github.com/chrisman/dotfiles/blob/master/tmux.conf
 
 ## Saving pane contents
 

@@ -1,28 +1,34 @@
 # LAWS
 
-there are lots of laws, razors, and adages out there in the world.
-here are a few.
+There are lots of laws, razors, and adages out there in the world.
+Here are a few.
 
- 1. [Betteridge's Law](#betteridge's-law)
- 2. [Brandolini's Law](#brandolini's-law)
- 3. [Chesterton's Law](#chesterton's-law)
- 4. [Conway's Law](#conway's-law)
- 5. [Cunningham's Law](#cunningham's-law)
- 6. [Godwin's Law](#godwin's-law)
- 7. [Goodhart's Law](#goodhart's-law)
- 8. [Greenspun's 10th law](#greenspun's-10th-law)
- 9. [Hanlon's Razor](#hanlon's-razor)
-10. [Hyrum's Law](#hyrum's-law)
-11. [Lindy's Law](#lindy's-law)
-12. [Moore's Law](#moore's-law)
-13. [Murphy's Law](#murphy's-law)
-14. [Pareto Principle](#pareto-principle)
-15. [Peter Principal](#peter-principal)
-16. [Poe's Law](#poe's-law)
-17. [Postel's Law](#postel's-law)
-18. [Stein's Law](#stein's-law)
-19. [Sturgeon's Law](#sturgeon's-law)
-20. [Zawinski's Law](#zawinski's-law)
+ 1. [Amdahl's Law](#amdahl's-law)
+ 2. [Betteridge's Law](#betteridge's-law)
+ 3. [Brandolini's Law](#brandolini's-law)
+ 4. [Chesterton's Law](#chesterton's-law)
+ 5. [Conway's Law](#conway's-law)
+ 6. [Cunningham's Law](#cunningham's-law)
+ 7. [Godwin's Law](#godwin's-law)
+ 8. [Goodhart's Law](#goodhart's-law)
+ 9. [Greenspun's 10th law](#greenspun's-10th-law)
+10. [Hanlon's Razor](#hanlon's-razor)
+11. [Hyrum's Law](#hyrum's-law)
+12. [Lindy's Law](#lindy's-law)
+13. [Moore's Law](#moore's-law)
+14. [Murphy's Law](#murphy's-law)
+15. [Pareto Principle](#pareto-principle)
+16. [Parkinson's law](#parkinson's-law)
+17. [Peter Principal](#peter-principal)
+18. [Poe's Law](#poe's-law)
+19. [Postel's Law](#postel's-law)
+20. [Stein's Law](#stein's-law)
+21. [Sturgeon's Law](#sturgeon's-law)
+22. [Zawinski's Law](#zawinski's-law)
+
+## Amdahl's Law
+
+The overall performance improvement gained by optimizing a single part of a system is limited by the fraction of time that the improved part is actually used
 
 ## Betteridge's Law
 

@@ -7,3 +7,10 @@ Three parts of a strategy:
 3. coherent action
 
 src: Good Strategy, Bad Strategy
+
+---
+
+[TDD](TDD) is tactics,
+[design](design) is strategy.
+
+https://github.com/johnousterhout/aposd-vs-clean-code/blob/main/README.md

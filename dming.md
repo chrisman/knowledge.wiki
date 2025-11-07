@@ -85,6 +85,8 @@ resources for running a game
 
     - encounter checklist: https://www.prismaticwasteland.com/blog/encounter-checklist
 
+    - 7-3-1 Prep: *Before a session, I come up with 7 total NPCs, locations, and encounters. I give each of these a motivation. I then come up with 3 sensory details for each that I can describe at the table (sights, smells, sounds, and so forth). Finally, I think of 1 way I can physically embody each at the table (a distinct noise, voice, verbal tic, body posture, mannerism, etc.). I write all these things down.*  https://www.gauntlet-rpg.com/blog/the-7-3-1-technique
+
     - 5x5 Prep: https://www.reddit.com/r/DnDBehindTheScreen/comments/c9e97l/fivebyfive_an_easy_to_use_prep_method/
 
     - 5 Rooms Dungeon

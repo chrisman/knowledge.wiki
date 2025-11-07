@@ -10,7 +10,7 @@
 
 ## As a base motivator
 
-From _Delivering Happiness_, a repurposing of the "3 'Why's" (./design.md): most life goals, large and small, when questioned with 3 "Why"s lead to an ultimate motivation of happiness.
+From _Delivering Happiness_, a repurposing of the "3 'Why's" ([design](design#3 Whys)): most life goals, large and small, when questioned with 3 "Why"s lead to an ultimate motivation of happiness.
 
 e.g., I want to be more active. Why? So I can start running again. Why? So I can run a marathon. Why? For the feeling of accomplishment, i.e. happiness.
 

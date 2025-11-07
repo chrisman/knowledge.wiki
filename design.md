@@ -1,4 +1,15 @@
+# Design
+
 > How to think about and solve problems and build things
+
+
+1. [3 Whys](#3-whys)
+2. [Problems](#problems)
+3. [Five Mindsets](#five-mindsets)
+4. [AEIOU System](#aeiou-system)
+5. [Bibliography](#bibliography)
+
+## 3 Whys
 
 Most mistakes/errors are design problems
     - Ask 3 "why"s to get the cause of a mistake or error
@@ -31,6 +42,21 @@ makes you feel energized and engaged.
 - Users
 
 src: Designing Your Life
+
+## Nightmare Bicycle
+
+> Imagine a bicycle where the product manager said: "people don't get math so
+> we can't have numbered gears. We need labeled buttons for gravel mode,
+> downhill mode, …"
+> 
+> This is the hypothetical "nightmare bicycle" that Andrea diSessa imagines in
+> his book Changing Minds.
+> 
+> As he points out: it would be terrible! We'd lose the intuitive understanding
+> of how to use the gears to solve any situation we encounter. Which mode do
+> you use for gravel + downhill?
+
+src: https://www.geoffreylitt.com/2025/03/03/the-nightmare-bicycle.html
 
 ## Bibliography
 

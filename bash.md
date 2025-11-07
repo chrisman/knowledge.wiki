@@ -3,6 +3,17 @@
 Bash and bash utils: how to do some stuff on the command line. Scripting,
 common utils, etc.
 
+ 1. [GNU Readline](#gnu-readline)
+ 2. [renaming files](#renaming-files)
+ 3. [finding files](#finding-files)
+ 4. [searching](#searching)
+ 5. [suspend and resume jobs](#suspend-and-resume-jobs)
+ 6. [zero pad](#zero-pad)
+ 7. [loops](#loops)
+ 8. [diffing and patching](#diffing-and-patching)
+ 9. [converting images](#converting-images)
+10. [expansion and substituion](#expansion-and-substituion)
+
 ## GNU Readline
 
 I never learned EMACS, so I never remember this stuff. But it's handy e.g. when

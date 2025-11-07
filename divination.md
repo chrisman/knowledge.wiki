@@ -1,5 +1,7 @@
 # Divination
 
+:divination:
+
 The most popular methods of divination I see around are [[tarot]] and [[iching]]
 
 but there is also bibliomancy, where you just open up a book and jab a finger in there and see what you find.

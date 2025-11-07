@@ -1,6 +1,9 @@
 # Tables
 
-just making a note that I'm seeing lots of airtables in general, and especially popping up in the immediate aftermath of covid to collect "still hiring" companies (although now that I look at it, many of those lists are mere googledoc spreadsheets)
+just making a note that I'm seeing lots of airtables in general, and especially
+popping up in the immediate aftermath of covid to collect "still hiring"
+companies (although now that I look at it, many of those lists are mere
+googledoc spreadsheets)
 
 https://airtable.com
 

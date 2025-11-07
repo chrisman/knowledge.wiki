@@ -7,12 +7,13 @@ SQLite as a document database
 - https://dgl.cx/2020/06/sqlite-json-support
 - https://antonz.org/generated-columns/
 - https://antonz.org/sqlite-is-not-a-toy-database/
+- https://blog.lmorchard.com/2023/05/12/toots-in-sqlite/
 
 SQLite (read-only) running on a static site
 https://phiresky.github.io/blog/2021/hosting-sqlite-databases-on-github-pages/
 
 Bashing JSON into Shape with SQLite
-https://christine.website/blog/sqlite-json-munge-2022-01-04
+https://xeiaso.net/blog/sqlite-json-munge-2022-01-04/
 
 SQLite is a [tcl](tcl) extension:
 https://www.tcl.tk/community/tcl2017/assets/talk93/Paper.html

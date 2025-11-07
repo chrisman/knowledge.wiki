@@ -88,7 +88,14 @@ To re-enable, the defaults are:
 /set weechat.look.align_end_of_lines message
 ```
 
-Of course, you can always just use `Alt-l`
+You can adjust the prefix width too:
+
+```
+/set weechat.look.prefix_align_max 8
+```
+
+And of course, you can always just use `Alt-l`
+which is called "Bear Display" 🐻
 
 ## Ignore
 
@@ -97,6 +104,22 @@ and you don't wanna hear it
 and you gotta block they ass.
 
 `/ignore add <nick>`
+
+## Filtering
+
+sometimes you don't wanna block a whole person
+but you don't wanna see certain content
+
+for example,
+i don't like it when people just spam "hi"
+and don't say anything else
+
+```
+/filter add hi * * ^hi$
+/filter add hello * * ^hello$
+```
+
+see `/help filter`
 
 ## SASL
 

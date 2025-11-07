@@ -5,6 +5,18 @@ any sort. Use [goodreads] for that.
 
 [goodreads]: https://www.goodreads.com/chrisman
 
+
+1. [Organizing](#organizing)
+2. [How to get free books](#how-to-get-free-books)
+3. [Converting and creating ebooks](#converting-and-creating-ebooks)
+   * [Creating epubs](#creating-epubs)
+   * [Creating `cbz`s](#creating-`cbz`s)
+   * [Converting PDF to epub](#converting-pdf-to-epub)
+   * [Converting epub to audio](#converting-epub-to-audio)
+4. [Audiobooks](#audiobooks)
+5. [Resources / Further Reading](#resources-/-further-reading)
+6. [Graph](#graph)
+
 ## Organizing
 
 * [Calibre] - useful with [DRM removal plugin]. Possibly the best and most used used single piece of open source software that I use. I should really contribute some time or money 🤔

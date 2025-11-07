@@ -10,3 +10,4 @@ i'm mostly interested in assembly for stuff like NES hacking
 - https://compudanzas.net/uxn_tutorial.html
 - https://asmtutor.com/
 - https://elly.town/d/blog/2022-01-26-chacha20-amd64-assembly.txt
+- https://github.com/FFmpeg/asm-lessons
