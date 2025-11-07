@@ -5,32 +5,3 @@
 !_TAG_PROGRAM_NAME	Vimwiki Tags
 !_TAG_PROGRAM_URL	https://github.com/vimwiki/vimwiki
 !_TAG_PROGRAM_VERSION	2024.01.24
-book	thinking-forth.md	3;"	vimwiki:thinking-forth\tthinking-forth#thinking-forth\tThinking Forth
-cards	canfield.md	6;"	vimwiki:canfield\tcanfield#canfield\tcanfield
-cards	freecell.md	3;"	vimwiki:freecell\tfreecell#freecell\tfreecell
-cards	klondike.md	3;"	vimwiki:klondike\tklondike#klondike\tklondike
-cards	mille-bornes.md	3;"	vimwiki:mille-bornes\tmille-bornes#mille-bornes\tMille Bornes
-cards	osmosis.md	3;"	vimwiki:osmosis\tosmosis#osmosis\tosmosis
-cards	pyramid.md	3;"	vimwiki:pyramid\tpyramid#pyramid\tPyramid
-dbt	dialectical behavior therapy.md	3;"	vimwiki:dialectical behavior therapy\tdialectical behavior therapy#dialectical-behavior-therapy\tdialectical behavior therapy
-divination	osmosis.md	389;"	vimwiki:osmosis\tosmosis#osmosis#cartomantic-osmosis\tCartomantic Osmosis
-forth	thinking-forth.md	3;"	vimwiki:thinking-forth\tthinking-forth#thinking-forth\tThinking Forth
-index	language.md	3;"	vimwiki:language\tlanguage#language\tlanguage
-knowledge	gurdjieff.md	8;"	vimwiki:gurdjieff\tgurdjieff#knowledge\tgurdjieff#knowledge
-language	esperanto.md	3;"	vimwiki:esperanto\tesperanto#esperanto\tEsperanto
-language	go.md	3;"	vimwiki:go\tgo#go\tgo
-language	spanish.md	3;"	vimwiki:spanish\tspanish#spanish\tSpanish
-language	tokipona.md	3;"	vimwiki:tokipona\ttokipona#toki-pona\ttoki pona
-language	zig.md	3;"	vimwiki:zig\tzig#zig\tzig
-math	relational-algebra.md	3;"	vimwiki:relational-algebra\trelational-algebra#math\trelational-algebra#math
-philosophy	stoicism.md	3;"	vimwiki:stoicism\tstoicism#stoicism\tstoicism
-solitaire	canfield.md	6;"	vimwiki:canfield\tcanfield#canfield\tcanfield
-solitaire	freecell.md	3;"	vimwiki:freecell\tfreecell#freecell\tfreecell
-solitaire	klondike.md	3;"	vimwiki:klondike\tklondike#klondike\tklondike
-solitaire	mille-bornes.md	3;"	vimwiki:mille-bornes\tmille-bornes#mille-bornes\tMille Bornes
-solitaire	osmosis.md	3;"	vimwiki:osmosis\tosmosis#osmosis\tosmosis
-solitaire	pyramid.md	3;"	vimwiki:pyramid\tpyramid#pyramid\tPyramid
-sql	psql.md	3;"	vimwiki:psql\tpsql#sql\tpsql#sql
-sql	sqlite.md	3;"	vimwiki:sqlite\tsqlite#sqlite\tSQLite
-tag-example	vimwiki.md	42;"	vimwiki:vimwiki\tvimwiki#vimwiki#tags\ttags
-therapy	dialectical behavior therapy.md	3;"	vimwiki:dialectical behavior therapy\tdialectical behavior therapy#dialectical-behavior-therapy\tdialectical behavior therapy

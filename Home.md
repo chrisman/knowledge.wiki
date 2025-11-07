@@ -6,7 +6,7 @@
 
 This is a smattering of notes on random topics from studies, personal practice, and books that I read.
 
-Somebody else has already written about every topic herein elsewhere more clearly and more concisely and with more authority, but this is *my* collection of learning, so sucks to your ass mar.
+Somebody else has already written about every topic herein elsewhere more clearly and more concisely and with more authority, but this is *my* collection of learning, so it's fine.
 
 ## Contents
 
