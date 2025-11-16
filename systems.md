@@ -28,8 +28,8 @@ Systems:
 
 Feedback loops can be:
 
-1. Balancing
-2. Reinforcing
+1. Balancing (goal seeking)
+2. Reinforcing (multiplying)
 
 Feedback is time travel. It can only describe what happened. Adjustment based
 on feedback will effect the future. It won't fix the present.
@@ -94,8 +94,46 @@ that is overcontrol. i.e. micromanagement. Everybody hates that.
 
 <cite>Thinking in Systems: A Primer, Donella H. Meadows</cite>
 
+## Systems Traps
+
+1.  Policy Resistance
+2.  Tragedy of the Commons
+3.  Success to the Successful
+4.  Seeking the Wrong Goal
+5.  Measuring the wrong thing
+6.  Shifting Responsibility to the Intervener (Addiction)
+7.  Eroding Standards
+8.  Breaking Rules
+9.  Escalation
+
+## Systems Leverage
+
+Most to least effective
+
+1.  Transcending Paradigm
+2.  Paradigm Change 
+3.  Goals
+4.  Self Organization 
+5.  Rules
+6.  Information Flow
+7.  Reinforcing Loops
+8.  Balancing Loops
+9.  Delays
+10. Structure
+11. Buffers
+12. Numbers / Constants
+
 
 ## Resources
 
-- https://ncase.me/loopy/
 - https://lethain.com/modeling-hiring-funnel-systems/
+- https://ncase.me/loopy/
+
+```refer
+%T Thinking in systems: a primer
+%A Meadows, Donella 
+%A Wright, Diana
+%D 2008
+%I Chelsea Green Publishing
+%X 9781603580557
+```
