@@ -35,6 +35,7 @@ Layout and design:
 Fonts!
 
 - https://uncut.wtf/
+- https://usemodify.com/
 
 Printing booklets: that's called *imposition*
 

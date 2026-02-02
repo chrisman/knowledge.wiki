@@ -155,6 +155,11 @@ instead of a whole web application.
 
 ## Notes
 
+> But git notes enable you to amend new information about old commits in a
+> special namespace. And they’re capable of so much more. Notes stow metadata
+> about anything tracked by git—any object: commits, blobs, and trees. All
+> without futzing with the object itself.
+
 - https://tylercipriani.com/blog/2022/11/19/git-notes-gits-coolest-most-unloved-feature/
 
 ## Stacked Diffs Versus Pull Requests

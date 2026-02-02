@@ -55,4 +55,5 @@ Links, resources, etc.
 - https://aphantasia.com/article/stories/writing-without-a-minds-eye/
 - https://www.metafilter.com/204972/There-are-variants-in-everything-human
 - https://radiolab.org/podcast/aphantasia
+- https://www.newyorker.com/magazine/2025/11/03/some-people-cant-see-mental-images-the-consequences-are-profound
 

@@ -39,3 +39,11 @@ Nonverbals:
 - Gesturing
 
 Src: _Validation_, Caroline Fleck
+
+```refer
+%B Validation: The New Psychology of Influence
+%A Caroline Fleck
+%I Orion Spring
+%D 2025
+%K validation
+```

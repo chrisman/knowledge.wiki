@@ -5,6 +5,9 @@
 !_TAG_PROGRAM_NAME	Vimwiki Tags
 !_TAG_PROGRAM_URL	https://github.com/vimwiki/vimwiki
 !_TAG_PROGRAM_VERSION	2024.01.24
+cards	cribbage solitaire.md	3;"	vimwiki:cribbage solitaire\tcribbage solitaire#cribbage-solitaire\tCribbage Solitaire
+cards	cribbage-solitaire.md	3;"	vimwiki:cribbage-solitaire\tcribbage-solitaire#cribbage-solitaire\tCribbage Solitaire
+cards	cribbage-squares.md	3;"	vimwiki:cribbage-squares\tcribbage-squares#cribbage-squares\tCribbage Squares
 clubs	cuttle.md	64;"	vimwiki:cuttle\tcuttle#what-do-the-cards-do#card-values\tCard Values
 crown	cuttle.md	128;"	vimwiki:cuttle\tcuttle#what-do-the-cards-do#royalty-crown\tRoyalty :crown:
 diamonds	cuttle.md	64;"	vimwiki:cuttle\tcuttle#what-do-the-cards-do#card-values\tCard Values
@@ -12,5 +15,8 @@ eyeglasses	cuttle.md	118;"	vimwiki:cuttle\tcuttle#what-do-the-cards-do#eight-eye
 hearts	cuttle.md	64;"	vimwiki:cuttle\tcuttle#what-do-the-cards-do#card-values\tCard Values
 small_blue_diamond	cuttle.md	59;"	vimwiki:cuttle\tcuttle#small_blue_diamond\tcuttle#small_blue_diamond
 small_orange_diamond	cuttle.md	56;"	vimwiki:cuttle\tcuttle#small_orange_diamond\tcuttle#small_orange_diamond
+solitaire	cribbage solitaire.md	3;"	vimwiki:cribbage solitaire\tcribbage solitaire#cribbage-solitaire\tCribbage Solitaire
+solitaire	cribbage-solitaire.md	3;"	vimwiki:cribbage-solitaire\tcribbage-solitaire#cribbage-solitaire\tCribbage Solitaire
+solitaire	cribbage-squares.md	3;"	vimwiki:cribbage-squares\tcribbage-squares#cribbage-squares\tCribbage Squares
 spades	cuttle.md	64;"	vimwiki:cuttle\tcuttle#what-do-the-cards-do#card-values\tCard Values
 sql	sqlite.md	3;"	vimwiki:sqlite\tsqlite#sqlite\tSQLite

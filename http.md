@@ -42,7 +42,18 @@ A: PUT is idempotent. POST is not.
 
 ## Testing APIs
 
-- https://github.com/liyasthomas/postwoman - an open source postman clone
+Postman is a
+FIVE BILLION
+dollar company.
+Why does testing APIs seem to be so complicated.
+I really don't think it needs to be.
+
+- https://justuse.org/curl/
+- https://hoppscotch.io/
+- https://yaak.app/
+- https://www.usebruno.com/
+- https://httpie.io/
+- https://github.com/ducaale/xh
 
 ## Other
 

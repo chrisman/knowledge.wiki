@@ -130,10 +130,10 @@ Most to least effective
 - https://ncase.me/loopy/
 
 ```refer
-%T Thinking in systems: a primer
+%B Thinking in systems: a primer
 %A Meadows, Donella 
 %A Wright, Diana
 %D 2008
 %I Chelsea Green Publishing
-%X 9781603580557
+%O 9781603580557
 ```
