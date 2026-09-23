@@ -112,3 +112,29 @@ Replication:
 - https://litestream.io/getting-started/
 - https://fly.io/docs/litefs/
 
+
+## SQLite Has Flexible Typing
+
+Advantages of strict tables
+
+Broadly, strict tables help enforce rigid types, like other SQL engines
+do.
+
+Prevents type mismatches on insert/update
+
+Most significantly, strict tables keep you from inserting the wrong
+type into a column. For example, SQLite normally lets you put text into
+an INTEGER column, but not with strict tables.
+
+-- Non-strict tables let you put anything anywhere.
+CREATE TABLE people_nonstrict (age INTEGER);
+INSERT INTO people_nonstrict (age) VALUES ('garbage');
+-- => works fine
+
+-- Strict tables don't allow that, which I prefer.
+CREATE TABLE people_strict (age INTEGER) STRICT;
+INSERT INTO people_strict (age) VALUES ('garbage');
+-- => error: cannot store TEXT value in INTEGER column
+
+Title:     Prefer STRICT tables in SQLite
+Link:      https://evanhahn.com/prefer-strict-tables-in-sqlite/

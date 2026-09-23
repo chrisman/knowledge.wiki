@@ -15,16 +15,17 @@ Here are a few.
 10. [Hanlon's Razor](#hanlon's-razor)
 11. [Hyrum's Law](#hyrum's-law)
 12. [Lindy's Law](#lindy's-law)
-13. [Moore's Law](#moore's-law)
-14. [Murphy's Law](#murphy's-law)
-15. [Pareto Principle](#pareto-principle)
-16. [Parkinson's law](#parkinson's-law)
-17. [Peter Principal](#peter-principal)
-18. [Poe's Law](#poe's-law)
-19. [Postel's Law](#postel's-law)
-20. [Stein's Law](#stein's-law)
-21. [Sturgeon's Law](#sturgeon's-law)
-22. [Zawinski's Law](#zawinski's-law)
+13. [Metcalfe's Law](#metcalfe's-law)
+14. [Moore's Law](#moore's-law)
+15. [Murphy's Law](#murphy's-law)
+16. [Pareto Principle](#pareto-principle)
+17. [Parkinson's law](#parkinson's-law)
+18. [Peter Principal](#peter-principal)
+19. [Poe's Law](#poe's-law)
+20. [Postel's Law](#postel's-law)
+21. [Stein's Law](#stein's-law)
+22. [Sturgeon's Law](#sturgeon's-law)
+23. [Zawinski's Law](#zawinski's-law)
 
 ## Amdahl's Law
 
@@ -74,6 +75,10 @@ With a sufficient number of users of an API, it does not matter what you promise
 
 The future life expectancy of some non-perishable things, like a technology or an idea, is proportional to their current age.
 
+## Metcalfe's Law
+
+the financial value or influence of a telecommunications network is proportional to the square of the number of connected users of the system (n^2).
+
 ## Moore's Law
 
 The number of transistors in an integrated circuit doubles about every two years.
@@ -115,3 +120,4 @@ Ninety percent of everything is crap
 ## Zawinski's Law
 
 Every program attempts to expand until it can read mail. Those programs which cannot so expand are replaced by ones which can.
+

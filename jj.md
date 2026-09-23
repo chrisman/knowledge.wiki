@@ -230,4 +230,5 @@ Tooling
 - https://github.com/rafikdraoui/jj-diffconflicts A conflict resolution merge tool for Jujutsu VCS that runs in Neovim
 - https://github.com/ohmyzsh/ohmyzsh/tree/master/plugins/jj Plugin for oh-my-zsh
 - https://github-wiki-see.page/m/jj-vcs/jj/wiki/Starship Configuring Starship prompt for jj
+- https://oppi.li/posts/jjj/ jjj = jj + fzf
 

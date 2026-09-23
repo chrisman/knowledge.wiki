@@ -1,3 +1,5 @@
+## Headless Wifi Config
+
 mount the sdcard and create a new text file called `wpa_supplicant.conf`
 
 ```
@@ -10,4 +12,10 @@ scan_ssid=1
 ssid="wifi name"
 psk="wifi password"
 }
+```
+
+## Scanning for Pi
+
+```
+ping guyute.local
 ```
